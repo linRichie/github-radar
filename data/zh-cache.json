@@ -909,6 +909,12 @@
     "blotato/contentskills": "面向 AI 智能体的内容技能集，支持视频创作与剪辑、脚本撰写、百余种主题特效、社交平台发布及私信自动转化。",
     "spcaeo/markstage": "面向 Astro 站点的可视化 Markdown 与 JSON 编辑器，作者按站点真实设计编辑，每次保存生成干净的 Git 差异，可自托管。",
     "khoavd18/skills": "面向 Claude Code 与 Codex 的可复用版本化技能库，提供数据、AI、全栈开发与 DevOps 场景的即装即用工作流。",
-    "LofiSu/OfferHunter": "开源的 STAR 简历技能，适配 Claude、ChatGPT、Codex、Grok 等智能体，提供中英双语范例、真实 JD 参考及 HTML/LaTeX 模板，用于中文 AI 求职简历。"
+    "LofiSu/OfferHunter": "开源的 STAR 简历技能，适配 Claude、ChatGPT、Codex、Grok 等智能体，提供中英双语范例、真实 JD 参考及 HTML/LaTeX 模板，用于中文 AI 求职简历。",
+    "n8n-io/nod": "开源个人 AI agent，自带电脑环境，可自动追发票、备会议、取消试用，在真实网站行动前征询确认，本地运行、模型自选。",
+    "obsidianmd/obsidian-skills": "教 agent 使用 Obsidian、Markdown、Bases 等开放格式的技能，便于自动管理笔记与知识库。",
+    "ersinkoc/phonebox": "把旧安卓手机变成跨平台桌面控制面板，124 个小组件、30 套模板，覆盖系统监控、AI 编码、媒体与自动化。",
+    "trustno1-coder/VIctory-NVIDIA": "为 NVIDIA RTX 调优的 VIctory 兼容层，支持 2K DLSS 帧生成，自带设置菜单与帧率统计。",
+    "ProjectLeonida/mandy": "Leonida 项目的延续，提供把 GTA VI 从 Xbox 移植到 PC 的接口层，用于适配并运行主机版内容。",
+    "DeadInternetStudios/100x-engineer-skill": "前 Cursor 工程师打造的技能，把提示词转化为经过形式化验证、可直接上线的生产级代码。"
   }
 }
