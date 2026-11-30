@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-30",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -889,6 +889,26 @@
     "aakashg/growth-podcast-transcripts": "把 Aakash Gupta 的增长播客 166 期节目转成 Markdown 文稿，标注说话人与时间戳，适合检索与内容再利用。",
     "hubooooooo/agent-workshop": "Agent 工坊：输入 PRD、需求点子或 Agent 方向，推导架构方案、组件选型与代码骨架，产出可在真实环境运行的产品。",
     "gulucaptain/Best-Paper-Writing-Skill": "Claude 与 Codex 技能，从 60 篇获奖论文提炼 CVPR、ICCV、NeurIPS 等顶会摘要、引言、方法与实验写法，辅助生成初稿。",
-    "MiguelFranken/payload-inplace": "为 Payload CMS 站点提供原地实时编辑：行内改文案、调用原生字段、拖拽调整区块并保留审核草稿。"
+    "MiguelFranken/payload-inplace": "为 Payload CMS 站点提供原地实时编辑：行内改文案、调用原生字段、拖拽调整区块并保留审核草稿。",
+    "Leaf82770/windows-mica-backdrop-customizer": "免费的 Windows 11 桌面应用，可为传统 Win32 程序自定义 Mica 与亚克力材质，并调整系统背景的透明度与模糊效果。",
+    "quartzdev666/windows-pdf-editor": "免费开源的 Windows PDF 编辑器，提供可视化界面，支持合并、拆分、旋转、裁剪与重排页面，方便整理和归档文档。",
+    "Codelab781/windows-clipboard-sync-manager": "免费开源的 Windows 剪贴板管理器，支持跨设备同步、历史记录与文本、图片及文件分享，便于在多台机器间流转内容。",
+    "hollow-445/windows-keyboard-manager": "免费开源的 Windows 键盘重映射软件，支持自定义布局、可编程按键、多层配置以及轻触与长按组合动作。",
+    "Quill400/windows-image-viewer": "快速免费的 Windows 图片查看器，支持照片浏览、简单编辑与文件夹管理，并可按需播放视频。",
+    "riveran0226/windows-explorer-blur-mica": "免费的 Windows 10 与 11 资源管理器美化工具，可为文件管理器添加亚克力、云母、透明与背景模糊效果。",
+    "mist-8659/windows-mouse-keyboard-sharing-kvm": "免费开源的 KVM 工具，可用一套键盘鼠标跨多台 Windows、macOS 与 Linux 电脑操作，并在多设备间共享剪贴板。",
+    "flint63-code/gitdesk-windows": "免费开源的 Windows Git 图形客户端，提供可视化提交历史、分支管理、SSH 与 Git LFS 等功能，方便日常版本控制。",
+    "nocta1554/windows-video-downloader-gui": "免费开源的 Windows 视频下载图形界面，基于 yt-dlp 支持 YouTube 及上千个网站的视频与音频下载。",
+    "Loris-593/notebook-fan-control-windows": "免费开源的 Windows 笔记本风扇控制软件，可自定义散热方案，并管理与监控笔记本温度。",
+    "Riven-639/windows-dwm-blur-glass-customizer": "免费的 Windows 10 与 11 DWM 美化工具，可为标题栏添加 Aero、亚克力、云母与毛玻璃等透明模糊效果，自定义空间较大。",
+    "Ash793318/windows-hardware-monitor": "免费开源的 Windows 硬件监控应用，可查看 CPU、GPU、内存与固态硬盘温度、风扇转速及系统性能状态。",
+    "leaf7684/windows-modern-media-player": "免费开源的 Windows 媒体播放器，基于 VLC 内核，支持视频流播放、字幕与画中画，兼具音频播放能力。",
+    "Red2076-arch/waifu2x-image-upscaler-windows": "免费开源的 Windows AI 图像放大与照片降噪工具，基于 ncnn 神经网络与 Vulkan 加速提升图片清晰度。",
+    "ZiZc3/VI-Patch": "面向 PS5 的 VI 补丁项目，仓库描述仅说明用途为游戏机平台补丁，未提供更多功能细节，建议自行查阅源码与说明。",
+    "khalilur14103026/crypto-accumulation-scanner": "社区驱动的加密货币吸筹扫描工具，支持 Telegram 告警与多种分析功能，主题涉及数据分析、RAG 与多智能体系统。",
+    "blotato/contentskills": "面向 AI 智能体的内容技能集，支持视频创作与剪辑、脚本撰写、百余种主题特效、社交平台发布及私信自动转化。",
+    "spcaeo/markstage": "面向 Astro 站点的可视化 Markdown 与 JSON 编辑器，作者按站点真实设计编辑，每次保存生成干净的 Git 差异，可自托管。",
+    "khoavd18/skills": "面向 Claude Code 与 Codex 的可复用版本化技能库，提供数据、AI、全栈开发与 DevOps 场景的即装即用工作流。",
+    "LofiSu/OfferHunter": "开源的 STAR 简历技能，适配 Claude、ChatGPT、Codex、Grok 等智能体，提供中英双语范例、真实 JD 参考及 HTML/LaTeX 模板，用于中文 AI 求职简历。"
   }
 }
