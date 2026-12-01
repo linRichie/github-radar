@@ -1,0 +1,23 @@
+name: Issue 自动分派
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: read
+
+jobs:
+  notify-orca:
+    if: github.event.label.name == 'agent-task'
+    runs-on: ubuntu-latest
+    steps:
+      - name: 通知 Orca 分派
+        env:
+          WEBHOOK_URL: ${{ secrets.ORCA_WEBHOOK_URL }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          REPO: ${{ github.repository }}
+        run: |
+          curl -fsS -X POST "$WEBHOOK_URL" \
+            -H 'Content-Type: application/json' \
+            --data "{\"issue_url\":\"$ISSUE_URL\",\"repo\":\"$REPO\",\"action\":\"labeled\",\"label\":\"agent-task\"}"
