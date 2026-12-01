@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -915,6 +915,25 @@
     "ersinkoc/phonebox": "把旧安卓手机变成跨平台桌面控制面板，124 个小组件、30 套模板，覆盖系统监控、AI 编码、媒体与自动化。",
     "trustno1-coder/VIctory-NVIDIA": "为 NVIDIA RTX 调优的 VIctory 兼容层，支持 2K DLSS 帧生成，自带设置菜单与帧率统计。",
     "ProjectLeonida/mandy": "Leonida 项目的延续，提供把 GTA VI 从 Xbox 移植到 PC 的接口层，用于适配并运行主机版内容。",
-    "DeadInternetStudios/100x-engineer-skill": "前 Cursor 工程师打造的技能，把提示词转化为经过形式化验证、可直接上线的生产级代码。"
+    "DeadInternetStudios/100x-engineer-skill": "前 Cursor 工程师打造的技能，把提示词转化为经过形式化验证、可直接上线的生产级代码。",
+    "Kite725/doom-engine-windows": "面向 Windows 的免费开源 DOOM 引擎移植版本，支持 OpenGL 与 Vulkan 渲染，提供高级模组支持和脚本扩展能力。",
+    "elkar84/openxcom-windows-strategy-game": "免费开源的 X-COM UFO Defense 与深海威胁复刻游戏，支持回合制战斗、战术任务以及模组扩展。",
+    "Delta-0126/unity-game-modding-framework": "免费开源的 Unity 游戏模组加载器与插件框架，面向 Windows 平台，支持 Mono、IL2CPP、XNA 与 .NET 游戏的模组开发与加载。",
+    "Willow-01409/windows-handheld-gaming-companion": "免费开源的 Windows 掌机游戏辅助工具，提供陀螺仪控制、手柄映射、控制器配置文件与性能监控功能。",
+    "Wispbyte8777/unreal-engine-lua-modding-toolkit": "免费 Windows 虚幻引擎 4/5 模组工具包，集成模组加载器、Lua 脚本框架、SDK 生成器与游戏调试能力。",
+    "xeno131747/unreal-engine-archive-explorer": "免费 Windows 虚幻引擎 4 与 5 归档查看器，可浏览 PAK 文件、检查游戏资源、预览 3D 模型并导出贴图。",
+    "wispbyte-28/mesh-network-vpn-windows": "免费开源的 Windows 网状 VPN，用于安全的点对点网络、虚拟局域网连接以及私有 SD-WAN 组网。",
+    "loop474/league-of-legends-client-toolkit": "免费开源的英雄联盟客户端管理工具，提供 LCU API 工具包、自动化能力和面向 Windows 的桌面实用功能。",
+    "ghost075364/luau-windows-runtime": "免费独立的 Windows Luau 运行时，提供异步 API、脚本工具、文件系统访问与网络支持，适合在桌面环境中编写和运行脚本。",
+    "Forge2104/subnautica-multiplayer-mod": "免费开源的深海迷航多人联机模组，支持 Windows 下合作探索海底、共享基地载具与生存体验。",
+    "Nova0684/ffxiv-windows-launcher": "免费开源的 Windows 版最终幻想 XIV 启动器，提供快速登录、自动登录、Discord 集成与游戏增强功能。",
+    "Ivory153/path-of-exile-build-planner": "免费离线的流放之路 Build 规划工具，支持技能树、角色属性、DPS 计算、物品配置与理论分析。",
+    "jadepixel6865/unreal-engine-vr-mod": "面向 Windows PC 游戏的通用虚幻引擎 VR 模组，支持 OpenXR、OpenVR、六自由度追踪与立体 3D，便于在电脑上体验虚拟现实。",
+    "peak21/openttd-transport-tycoon-simulation": "免费开源的 Windows 运输大亨与商业模拟游戏，支持火车、公路车辆、船舶和飞机的运输经营。",
+    "umbra527/windows-multi-store-game-launcher": "免费开源的 Windows 游戏启动器，将 Epic Games、GOG 和 Amazon Games 游戏库整合到一个桌面应用，方便统一管理与启动游戏。",
+    "Jakubantalik/transitions.dev": "UI 动效智能体，收录四十余种精心设计的过渡动效，提供可嵌入日常工作流程的技能库。",
+    "matheusmongarde/cara-propria": "面向 Claude Code、Codex 与 Cursor 的技能，用方法、tokens、DESIGN.md 和浏览器验证去除界面的 AI 味，让设计更贴近人工打磨的效果。",
+    "AdrianAlonsoDev/quilla": "开源 CRM，提供报价单、合同、工单及客户聊天功能，可灵活改造以适配自身业务需求。",
+    "kevin-2023-code/job-agent": "面向 Claude Code、Codex 等工具的开源求职技能，支持岗位评分、简历定制、申请填写与进度跟踪。"
   }
 }
