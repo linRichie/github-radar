@@ -944,6 +944,20 @@
     "Wangdev0/ebti": "开源市场事件引擎，支持 Solana、Robinhood Chain 及文件导入，实时处理行情事件并驱动交易策略。",
     "gokayfem/glsl-studies": "454 个基于 GLSL ES 3.00 的程序化图形研究案例，面向 WebGL2，是学习着色器编程的宝贵素材库。",
     "smnandre/symfony-ux-skills": "Symfony UX 的智能体技能包，覆盖 Live Component、Turbo 等，让 AI 编码助手掌握 Symfony 生态。",
-    "devcelio/resume-template": "智能体简历技能插件，可撰写、定制并编译对 ATS 友好的 LaTeX 简历，助力求职者通过机器筛选。"
+    "devcelio/resume-template": "智能体简历技能插件，可撰写、定制并编译对 ATS 友好的 LaTeX 简历，助力求职者通过机器筛选。",
+    "stonemillkeystone33/nsp-box-emulator-x64": "围绕 Windows x64 平台的 NSP Box 模拟器下载与设置资源，涵盖便携版、专业版配置及模拟器相关说明。",
+    "oatraven/pro-tools-audio-x64": "围绕 Pro Tools 数字音频工作站的 Windows 平台相关资源，涵盖 2026 版、便携版、VST3 插件与安装设置说明。",
+    "antfu/img-auto-parallax": "一个可直接替换 img 标签的 Web 组件，利用端侧深度估计为照片添加景深与视差效果，支持 WebGL 与 WebGPU。",
+    "AttilaHuff/roblox-executor-x64": "面向 Windows 的 Roblox Luau 脚本执行器相关内容，涉及免密钥执行、脚本作弊与下载安装，属第三方游戏辅助工具。",
+    "egretprairie62787/solana-bot-cli": "面向 Solana 链的命令行交易机器人项目，涉及 Pumpfun 狙击与自动交易策略，提供 Windows 平台便携版配置内容。",
+    "douglas3554/uniswap-v4-mev-bot": "针对 Uniswap V4 的 MEV 套利机器人项目，包含狙击策略实现与 Windows 平台安装设置内容，以 TypeScript 语言编写。",
+    "tantivyassembly/american-truck-simulator-companion-x64": "美国卡车模拟游戏的 Windows 辅助工具，涉及修改菜单、作弊与训练器功能，以 Python 项目形式提供相关设置资源。",
+    "statorwander4815/reaper-daw": "围绕 REAPER 数字音频工作站的 Windows 平台相关资源，涵盖便携版、VST3 插件支持与安装设置相关内容。",
+    "rickhayashi296/codex-executor-luau": "面向 Windows 的 Luau 脚本执行器项目，涉及免密钥执行与 Roblox 脚本运行，采用 Lua 语言编写，属第三方辅助工具。",
+    "uplandmiller/claude-code-cli-studio-x64": "围绕 Claude Code 命令行工具的 Windows x64 平台资源，提供便携版、专业版与 Studio 版的下载和安装设置相关内容。",
+    "mays69426/oobabooga-webui": "面向本地大语言模型交互的 Oobabooga WebUI 项目，关联 Ollama、ComfyUI 与 Stable Diffusion 生态，提供 Windows 平台安装与配置相关说明。",
+    "Mata60/jupiter-trading-bot": "面向 Solana 生态 Jupiter 的交易机器人项目，涉及狙击策略与自动交易，包含 Windows 平台配置相关内容，以 TypeScript 编写。",
+    "finiteloop/truss": "一门专为智能体编写软件而设计的编程语言，采用 Rust 实现，聚焦代理生成代码场景下的开发体验与工具链支持。",
+    "OpenClaudia/openclaudia-skills": "为 Claude Code、Codex 等 AI 编码代理提供的 78 项开源营销技能，覆盖 SEO、GEO、内容创作、邮件、广告投放与增长分析。"
   }
 }
