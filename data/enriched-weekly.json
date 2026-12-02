@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "mode": "weekly",
   "generatedBy": "workbuddy-automation",
   "note": "周报上榜项目解读：trending 与 growthRank Top10 去重；当日已有日报解读的复用，其余由 AI 补全六字段。",
@@ -1250,6 +1250,29 @@
         "涉及账号操作，务必限定授权范围",
         "网站界面变更可能导致流程失效",
         "建议先在非关键账户试运行"
+      ]
+    },
+    "obsidianmd/obsidian-skills": {
+      "tagline": "教编码智能体使用 Obsidian 与开放格式（Markdown、Bases、JSON Canvas）管理笔记库。",
+      "value": "让 AI 助手真正接管个人知识库的整理与检索，笔记按开放格式存储、不被厂商锁定。",
+      "features": [
+        "官方技能包：由 Obsidian 团队维护，操作符合软件最佳实践",
+        "开放格式优先：纯 Markdown 与 JSON Canvas，数据可迁移",
+        "知识库操作全覆盖：检索、整理、建库、双链维护"
+      ],
+      "scenarios": [
+        "让 agent 定期整理和归档个人笔记",
+        "批量重组旧笔记并补建双向链接",
+        "在 Obsidian 库内做智能检索与摘要"
+      ],
+      "inputs": [
+        "Obsidian 库路径（或其 Markdown 文件目录）",
+        "整理目标与规则（命名、标签、归档结构）"
+      ],
+      "caveats": [
+        "操作前建议先备份库目录",
+        "复杂依赖插件的功能可能无法由 agent 直接驱动",
+        "私密笔记注意本地权限与同步范围"
       ]
     }
   }

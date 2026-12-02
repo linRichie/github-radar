@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -934,6 +934,16 @@
     "Jakubantalik/transitions.dev": "UI 动效智能体，收录四十余种精心设计的过渡动效，提供可嵌入日常工作流程的技能库。",
     "matheusmongarde/cara-propria": "面向 Claude Code、Codex 与 Cursor 的技能，用方法、tokens、DESIGN.md 和浏览器验证去除界面的 AI 味，让设计更贴近人工打磨的效果。",
     "AdrianAlonsoDev/quilla": "开源 CRM，提供报价单、合同、工单及客户聊天功能，可灵活改造以适配自身业务需求。",
-    "kevin-2023-code/job-agent": "面向 Claude Code、Codex 等工具的开源求职技能，支持岗位评分、简历定制、申请填写与进度跟踪。"
+    "kevin-2023-code/job-agent": "面向 Claude Code、Codex 等工具的开源求职技能，支持岗位评分、简历定制、申请填写与进度跟踪。",
+    "vercel-labs/ui": "为智能体设计的界面行为组件库，帮助 AI 构建和驱动下一代应用，提供可复用的交互模式与构建基元。",
+    "readmet3xt-lab/foxhound": "兼容层工具，可在 Windows 上直接运行 Xbox Series GDK 游戏可执行文件，让主机游戏移植到 PC 更便捷。",
+    "sol1560/Captae": "跨平台本地媒体下载与库管理工具，支持 macOS、Windows 与 Linux，集中收藏和管理下载的视频资源。",
+    "beautifulrem/tdl-next": "用 Go 编写的高速 Telegram 下载器，支持断点续传、批量上传与消息导出，性能出色且资源占用低。",
+    "Nwflower/Reims-Go": "面向 Windows 的便携式 GPU 加速 macOS 虚拟机启动器，在 x86 平台上流畅运行 macOS 系统。",
+    "baidu/Unlimited-SVG": "百度的 SVG 生成项目，将视觉世界投影为无限可缩放的 SVG 矢量图形，探索矢量表示的新范式。",
+    "Wangdev0/ebti": "开源市场事件引擎，支持 Solana、Robinhood Chain 及文件导入，实时处理行情事件并驱动交易策略。",
+    "gokayfem/glsl-studies": "454 个基于 GLSL ES 3.00 的程序化图形研究案例，面向 WebGL2，是学习着色器编程的宝贵素材库。",
+    "smnandre/symfony-ux-skills": "Symfony UX 的智能体技能包，覆盖 Live Component、Turbo 等，让 AI 编码助手掌握 Symfony 生态。",
+    "devcelio/resume-template": "智能体简历技能插件，可撰写、定制并编译对 ATS 友好的 LaTeX 简历，助力求职者通过机器筛选。"
   }
 }
