@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -958,6 +958,23 @@
     "mays69426/oobabooga-webui": "面向本地大语言模型交互的 Oobabooga WebUI 项目，关联 Ollama、ComfyUI 与 Stable Diffusion 生态，提供 Windows 平台安装与配置相关说明。",
     "Mata60/jupiter-trading-bot": "面向 Solana 生态 Jupiter 的交易机器人项目，涉及狙击策略与自动交易，包含 Windows 平台配置相关内容，以 TypeScript 编写。",
     "finiteloop/truss": "一门专为智能体编写软件而设计的编程语言，采用 Rust 实现，聚焦代理生成代码场景下的开发体验与工具链支持。",
-    "OpenClaudia/openclaudia-skills": "为 Claude Code、Codex 等 AI 编码代理提供的 78 项开源营销技能，覆盖 SEO、GEO、内容创作、邮件、广告投放与增长分析。"
+    "OpenClaudia/openclaudia-skills": "为 Claude Code、Codex 等 AI 编码代理提供的 78 项开源营销技能，覆盖 SEO、GEO、内容创作、邮件、广告投放与增长分析。",
+    "wrong-nebula/forma": "面向 AI 智能体的纯 Rust 无头 Blender 重写版，体积约 1.2 MB，提供三维 B-rep 建模引擎、命令行工具与 MCP 服务接口。",
+    "paipiange/uncensored-nsfw-ai-zh": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "mxhm11cr/WSM": "让 macOS 应用运行在 Windows 桌面的工具，提供后台运行机制与集成式应用窗口，便于跨系统使用。",
+    "SandBar-developer/VIctory-SandBar": "VIctory 的延续分支，采用统一内存与可变 BAR 内存模型，旨在让 Xbox Series 游戏借助 D3D12 直接在 PC 上运行。",
+    "matheusmongarde/zapflow": "把 WhatsApp 变成 CRM 的开源免费方案，内置客服接待、看板、Pix、日程及 AI 代理，可自托管在个人电脑或 VPS。",
+    "dijkstra-bracket/Rust-Cheat": "Rust Cheat 面向 Windows 10 和 11 x64 的独立包与配置工作区，用于集中组织相关工具及配套配置文件。",
+    "ospreyalder75/archive-cfg-90": "面向 Windows 11 的归档工作区仓库，仓库描述仅为归档工作区，未提供更详细的功能说明。",
+    "cablesignaller/CS2-Cheat": "CS2 Cheat 面向 Windows 10 和 11 x64 的独立包与配置工作区，用于集中存放相关配置文件与使用材料。",
+    "raftoauth/Warzone-Cheat": "Warzone Cheat 面向 Windows 10 和 11 x64 的独立包与配置工作区，用于集中存放相关配置文件与使用材料。",
+    "cementostrichsport/Optimizer": "便携式 Windows 优化工具，可关闭遥测、管理服务和启动项、移除预装应用、编辑 hosts 并切换 DNS，改动可撤销。",
+    "theNetworkChuck/the-burrow": "本地优先的家庭门户与 1920×1080 厨房墙挂看板，可随处运行并借助 AI 调整界面与内容。",
+    "PrivateInverter/ComfyUI": "基于节点的扩散模型图形界面、API 与后端，可在 Windows 本地以模块化工作流生成图像、视频和音频。",
+    "TeacherPinpoint/LocalSend": "开源 AirDrop 替代方案，通过局域网加密传输文件，无需服务器、账号或大小限制，提供安装包与便携版。",
+    "DeputyRoller/Czkawka": "快速便携的 Windows 清理工具，可查找重复文件、相似图片视频、重复音乐、空目录、失效链接与大文件。",
+    "SwimmerLadle/TranslucentTB": "轻量 Windows 10/11 工具，让任务栏透明、模糊或亚克力，并支持最大化、开始菜单和全屏等动态模式。",
+    "guokaigdg/animal-island-ui": "一个可爱的 React UI 组件库，面向 Vibe Coding 场景，提供萌系风格组件与更加友好的开发体验。",
+    "KylonAI/self-driving-crm": "基于 Kylon 构建的开源 CRM，可由智能体以 Skills 方式安装，并自动保持客户数据持续更新。"
   }
 }
