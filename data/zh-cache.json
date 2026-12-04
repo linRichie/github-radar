@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -975,6 +975,13 @@
     "DeputyRoller/Czkawka": "快速便携的 Windows 清理工具，可查找重复文件、相似图片视频、重复音乐、空目录、失效链接与大文件。",
     "SwimmerLadle/TranslucentTB": "轻量 Windows 10/11 工具，让任务栏透明、模糊或亚克力，并支持最大化、开始菜单和全屏等动态模式。",
     "guokaigdg/animal-island-ui": "一个可爱的 React UI 组件库，面向 Vibe Coding 场景，提供萌系风格组件与更加友好的开发体验。",
-    "KylonAI/self-driving-crm": "基于 Kylon 构建的开源 CRM，可由智能体以 Skills 方式安装，并自动保持客户数据持续更新。"
+    "KylonAI/self-driving-crm": "基于 Kylon 构建的开源 CRM，可由智能体以 Skills 方式安装，并自动保持客户数据持续更新。",
+    "RX-003/g1-multiline-research": "Google One 多商品订阅链路复现笔记，提供 AI 可执行手册与踩坑清单，便于按步骤复现订阅流程。",
+    "RyouDYFZ/RecognizeMe": "用面容识别解锁 Mac 的小型工具，抬眼看一眼即可完成解锁，Swift 编写，主打便捷与流畅体验。",
+    "ObsidianPacker/Stirling-PDF": "隐私优先的本地 PDF 工具箱，内置合并、拆分、压缩、OCR、转换、签名与涂黑等 50 多种功能，Windows 端全本地运行。",
+    "Yottaflatrack/ExplorerPatcher": "在 Windows 11 上恢复 Windows 10 风格的任务栏、开始菜单、Alt+Tab 与资源管理器功能区，支持逐屏设置和一键安装。",
+    "Ryze-AI-Adgent/marketing-engineering-skills": "面向 Claude 的营销技能集，含 49 项免费营销技能，覆盖谷歌与 Meta 广告、SEO 及 AI 可见性，并配套广告平台连接器。",
+    "mocasus/unprompted": "面向 AI 编码智能体的网页设计引擎与反套路过滤器，提供六种 WCAG 原型、Tailwind 与 shadcn 导出、规则校验及自动修复。",
+    "WenyuChiou/academic-writing-skills": "证据锁定的学术写作与同行评审技能集，支持中英繁简三语，一键体检论文稿件并安全回写 Word 修订，适配多款智能体。"
   }
 }
