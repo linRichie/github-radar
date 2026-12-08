@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1027,6 +1027,23 @@
     "kunkundi/crossdesk": "一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
     "Folkbench/folkbench": "Folkbench AI API 中转站评测与排行榜，对比可用率、稳定性、延迟与成本，并提供多 CLI 切换工具。",
     "alchaincyf/huashu-motion": "让你的 agent 一键直出商业级产品宣传片：会作曲，能指着画面直接修改。",
-    "Futureppo/fuck_baidunetdisk": "百度网盘不限速下载工具，突破官方限速，提升大文件下载体验。"
+    "Futureppo/fuck_baidunetdisk": "百度网盘不限速下载工具，突破官方限速，提升大文件下载体验。",
+    "magnitudedev/magnitude": "开源推理引擎，把模型权重分摊到显卡、内存和固态硬盘，让普通电脑也能运行；兼容苹果芯片、英伟达、AMD、英特尔以及纯处理器环境。",
+    "lukasz-madon/awesome-remote-job": "远程工作机会与资源精选清单，收录可远程办公岗位及配套工具、社区与经验文章，适合按主题查找远程职位相关信息。",
+    "flectar/mail": "从零打造的轻量邮件客户端，主打原生速度与即时启动，空闲时私有内存占用约二十兆，追求快速响应和低资源消耗。",
+    "jackwener/OpenCLI": "把任意网站转换成命令行工具，并借助已登录的浏览器会话让智能代理直接操作网页，减少重复登录与授权配置。",
+    "avelino/awesome-go": "Go 语言优质资源精选列表，汇总框架、函数库与实用软件，按主题分类整理，适合查找成熟组件和了解生态全貌。",
+    "liebridunin1973/meshmuse": "面向 Blender 的 AI 助手与模型上下文协议桥接插件，可调用本地或云端模型生成物体、材质和灯光，并允许外部客户端接入。",
+    "sai2fast/zword": "面向智能代理的逆向工程引擎，数秒内反编译完整二进制文件，并让每个分析结论都能回溯到原始字节，便于自动化审计。",
+    "huami1314/WCLab": "微信实验室：在苹果手机上开关微信灰度实验，不注入、不重签、不越狱，方便体验微信尚未全面开放的新功能。",
+    "d3xvn/pawn": "仅九十四万参数的国际象棋 Transformer，不依赖搜索即可走棋，在 DeepMind 谜题基准上达到百分之七十四点六的准确率。",
+    "LoreanXavier/WinCompositorGuard": "独立的 Windows 十与十一合成器及输入稳定性守护程序，负责处理器核心隔离、显卡优先级和失控高优先级线程防护。",
+    "onuncapca1973/patchmind-free-api-for-blender": "Blender 免费 AI 编辑插件，只处理选中区域：框选范围、点选面或物体即可重贴图、换风格、雕刻，无需 API 密钥。",
+    "Aditya1404Sal/wasmdroid": "在浏览器标签页中运行完整安卓十七系统，内核编译为 WebAssembly，无需安装或云手机，拖入安装包即可执行。",
+    "VoiceStudio-Labs/VoiceStudio": "VoiceStudio 官方镜像：本地运行的 AI 语音工作台，支持声音克隆、设计、配音、听写、转写与旁白，覆盖六百多种语言。",
+    "veristack-ai/id-document-verification-api-python": "Python 身份证件核验接口示例，覆盖 OCR、机读区与条码读取、证件活体检测，以及核验结果的批量导出。",
+    "everyinfra/seo-skills": "面向代码助手等十余种代理的免费搜索引擎优化技能，内置多市场门户、脚本与大量测试，支持多语言优化和监控。",
+    "openartifactsai/open-artifacts": "开放且不限代理与模型的创作件工具，全部以本地纯文件保存，可编辑和评论幻灯片、界面稿、白板、表格、仪表盘与文档。",
+    "gzchenhao/openhire": "用 AI 反向筛选雇主的求职技能集与 MCP 服务：直读企业招聘系统核对岗位是否仍开放、公司是否真实，简历保留在本机。"
   }
 }
