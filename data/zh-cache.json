@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1044,6 +1044,25 @@
     "veristack-ai/id-document-verification-api-python": "Python 身份证件核验接口示例，覆盖 OCR、机读区与条码读取、证件活体检测，以及核验结果的批量导出。",
     "everyinfra/seo-skills": "面向代码助手等十余种代理的免费搜索引擎优化技能，内置多市场门户、脚本与大量测试，支持多语言优化和监控。",
     "openartifactsai/open-artifacts": "开放且不限代理与模型的创作件工具，全部以本地纯文件保存，可编辑和评论幻灯片、界面稿、白板、表格、仪表盘与文档。",
-    "gzchenhao/openhire": "用 AI 反向筛选雇主的求职技能集与 MCP 服务：直读企业招聘系统核对岗位是否仍开放、公司是否真实，简历保留在本机。"
+    "gzchenhao/openhire": "用 AI 反向筛选雇主的求职技能集与 MCP 服务：直读企业招聘系统核对岗位是否仍开放、公司是否真实，简历保留在本机。",
+    "helm/helm": "Kubernetes 官方包管理器，用 Chart 模板化应用的部署资源，支持版本管理、依赖处理与一键回滚，是云原生应用分发的事实标准。",
+    "prettier/prettier": "坚持己见的代码格式化工具，用统一规则自动整理 JavaScript、TypeScript、CSS 等文件，减少团队在缩进和换行上的争论。",
+    "fluxcd/flux2": "基于 GitOps 的 Kubernetes 持续交付方案，以 Git 仓库为唯一事实来源，自动同步集群状态并提供健康检查与渐进式发布能力。",
+    "rohitg00/ai-engineering-from-scratch": "从零开始的 AI 工程实战教程，带你学习、动手构建并上线应用，覆盖提示词、检索增强与智能体等完整开发流程。",
+    "elastic/elasticsearch": "开源分布式搜索与分析引擎，提供近实时的全文检索、结构化查询和聚合能力，常与日志、指标和可观测性套件配合使用。",
+    "rancher/rancher": "完整的容器管理平台，统一纳管多集群与多云环境，提供集群部署、工作负载编排、监控告警和权限控制等能力。",
+    "goharbor/harbor": "CNCF 毕业的开源容器镜像仓库，支持 OCI 制品托管、权限分级、漏洞扫描与镜像签名，帮助企业安全分发交付物。",
+    "zeux/meshoptimizer": "网格优化库，通过顶点索引重排、简化与网格压缩让三维模型体积更小、渲染更快，适用于网页和移动端的实时图形应用。",
+    "grafana/loki": "受 Prometheus 启发的日志聚合系统，按标签索引日志流，支持高吞吐写入与快速查询，常与 Grafana 联用做可视化排障。",
+    "shengshu-ai/Vidu-S3": "生数科技 Vidu S3 开源仓库，聚焦实时交互、视频编辑与代码驱动的游戏玩法，展示模型能力与应用接入方式。",
+    "RitOnchain/awesome-claude-trading": "精选的 Claude 量化交易资源列表，汇集算法交易相关提示词、工具与实践案例，便于快速搭建研究辅助工作流。",
+    "bunnymarcus/nano-banana-3-api": "面向 Nano Banana 3 图像生成服务的接口封装，提供 Python、Node.js 与 cURL 客户端，支持透明背景、图层、SVG 矢量输出及 8K 高清图片。",
+    "DominikScholz/walzer": "被称为音频界 three.js 的创作库，用几行 JavaScript 写歌并在实时编辑器试听，配合轻量 Rust/WASM 引擎跨平台播放。",
+    "kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver": "独立重建的 PHOTON 格式解析与处理工具，提供 .photon 文件的相关操作实现，面向富士通 Kozuchi 相关研究复现。",
+    "10291124jcjc-dotcom/guiji-wedding-mv": "从新人照片与故事生成剧本，再用 ImageGen 和 MAGI-2 制作婚礼 MV，附 30 秒实测样片与完整制作流程。",
+    "chengqing198-lang/paper-ai-detector": "离线 CPU 运行的学术论文 AI 风险检测工具，支持中英文及双语文本，用自适应局部定位与统计方法标注可疑段落。",
+    "LarsJansen/staticmate": "自托管的 PHP 发布后端，通过 MCP 让 AI 助手操作既有静态网站，发布前需人工确认，并支持一键回滚且无需传统 CMS。",
+    "o11y-dev/opentelemetry-skill": "面向 AI 辅助可观测性工程的认知架构技能包，把 OpenTelemetry 排障流程与上下文组织成代理可复用的指导规范。",
+    "LeadMagic/gtm-skills": "面向 Claude Code、Codex 与 Copilot 的 GTM 代理技能集，涵盖销售、营销、搜索引擎优化、收入运营与客户调研的执行手册及配套模板。"
   }
 }
