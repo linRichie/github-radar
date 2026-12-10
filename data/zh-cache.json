@@ -1086,6 +1086,11 @@
     "initPM/ai-fraud-risk-engine": "可解释的交易风险评分引擎，用加权启发式规则与模拟决策逻辑识别欺诈，同时尽量减少对正常用户的打扰。",
     "weijt606/anti-vibe-writing": "面向编码代理的写作技能，去除文本里的模板腔、咨询套话、多余标记与复制痕迹，让中英文表达更像真人写作。",
     "emrekgn/tailored-resume-skill": "按招聘要求定制简历的代理技能，不虚构经历，输出可编辑文档、适合自动筛选的简历文件，并说明匹配点与差距。",
-    "ever-co/gauzy": "开源企业管理系统，集成企业资源计划、客户关系管理、人力资源、招聘流程与项目管理等模块，适合统一承载日常运营。"
+    "ever-co/gauzy": "开源企业管理系统，集成企业资源计划、客户关系管理、人力资源、招聘流程与项目管理等模块，适合统一承载日常运营。",
+    "figma/mcp-server-guide": "Figma MCP 服务器使用指南，讲解如何连接设计工具与编码 agent，把设计稿上下文直接带入开发流程，减少视觉还原偏差。",
+    "Asymptote-Labs/agent-beacon": "面向 AI agent 的跨框架自我改进记忆层，让不同编码工具共享并持续沉淀记忆，附带社区交流入口。",
+    "wrong-nebula/sculta": "仅 1.2MB 的纯 Rust 三维建模引擎，作为无头 Blender 的独立替代，为 AI agent 提供 B-rep 建模、命令行与 MCP 服务。",
+    "larpcity/larp": "基于 GPL-3.0 的 Xbox Series 到 Windows D3D12 兼容层源码构建，仅提供代码，不含任何游戏文件或素材。",
+    "QwinkleTee/fastsh": "单文件 Rust 可执行程序，集 Windows 10/11 原生命令运行器、智能网页内容提炼与 MCP 服务器于一体。"
   }
 }

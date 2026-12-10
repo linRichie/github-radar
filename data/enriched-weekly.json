@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-10",
   "mode": "weekly",
   "generatedBy": "workbuddy-automation",
   "note": "周报上榜项目解读：trending 与 growthRank Top10 去重；当日已有日报解读的复用，其余由 AI 补全六字段。",
@@ -1473,6 +1473,206 @@
         "复杂图示需人工微调",
         "生成质量依赖 agent 能力",
         "特定字体可能需本地适配"
+      ]
+    },
+    "magnitudedev/magnitude": {
+      "tagline": "把大模型摊到 GPU、内存与 SSD 上运行的开源推理引擎，普通 Mac/PC 也能本地跑。",
+      "value": "用分层卸载突破显存限制，让消费级设备无需升级硬件即可本地运行大模型。",
+      "features": [
+        "GPU/内存/SSD 三级模型分布",
+        "跨平台支持 Apple Silicon/NVIDIA/AMD/Intel 及纯 CPU",
+        "面向日常 Mac 与 PC 的本地推理",
+        "开源可自建"
+      ],
+      "scenarios": [
+        "无独显笔记本本地跑大模型",
+        "隐私敏感数据的离线推理",
+        "低成本批量推理试验"
+      ],
+      "inputs": [
+        "兼容的模型权重",
+        "本机 GPU 与内存/SSD 容量",
+        "量化与并发参数"
+      ],
+      "caveats": [
+        "SSD 参与会显著拖慢吞吐",
+        "超大模型仍受内存带宽制约",
+        "CPU 模式仅适合小模型或调试"
+      ]
+    },
+    "jesdga95/basalt": {
+      "tagline": "针对 NVIDIA Blackwell 架构深度优化的本地推理引擎。",
+      "value": "吃透新架构特性，在 Blackwell 卡上拿到更高吞吐与更低延迟。",
+      "features": [
+        "Blackwell 专属优化",
+        "本地部署推理",
+        "面向新一代 NVIDIA 显卡"
+      ],
+      "scenarios": [
+        "Blackwell 工作站本地大模型推理",
+        "低延迟 agent 后端",
+        "新架构性能评测"
+      ],
+      "inputs": [
+        "Blackwell 架构 GPU",
+        "模型权重与量化配置",
+        "并发与上下文参数"
+      ],
+      "caveats": [
+        "硬件门槛高，仅适配 Blackwell",
+        "旧卡无法享受优化收益",
+        "需关注驱动与 CUDA 版本匹配"
+      ]
+    },
+    "andrewyng/openworker": {
+      "tagline": "Andrew Ng 团队推出的开放 AI 工作者框架，把 agent 能力封装为可复用的工作流。",
+      "value": "降低 agent 应用搭建门槛，让重复性工作交给可编排的智能体执行。",
+      "features": [
+        "开放 agent 工作流框架",
+        "面向真实工作任务的封装",
+        "可接入云端或本地模型",
+        "附带权限审批与安全沙箱"
+      ],
+      "scenarios": [
+        "自动化重复性办公任务",
+        "搭建行业 agent 原型",
+        "教学与课程实践"
+      ],
+      "inputs": [
+        "任务定义与工作流描述",
+        "模型与工具访问权限",
+        "执行边界与人工确认点"
+      ],
+      "caveats": [
+        "仓库无英文描述，定位以官方 README 为准",
+        "自动化结果需人工复核",
+        "生态与文档仍在演进"
+      ]
+    },
+    "Niko1221/Strata": {
+      "tagline": "一键在 Windows/Linux/Mac 消费级硬件上跑大模型的本地推理引擎。",
+      "value": "屏蔽 Intel/AMD/NVIDIA/Apple 各平台差异，用一键安装把本地大模型门槛降到最低。",
+      "features": [
+        "跨平台一键安装",
+        "兼容 Intel/AMD/NVIDIA/Apple 全硬件",
+        "Strata 推理引擎",
+        "面向消费级设备"
+      ],
+      "scenarios": [
+        "个人电脑本地运行大模型",
+        "多平台团队统一推理环境",
+        "离线隐私推理"
+      ],
+      "inputs": [
+        "本机硬件与系统信息",
+        "模型权重",
+        "内存与量化设置"
+      ],
+      "caveats": [
+        "消费级硬件难跑超大模型",
+        "一键安装可能掩盖底层调优细节",
+        "不同平台性能差异大"
+      ]
+    },
+    "jundot/omlx": {
+      "tagline": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理与 SSD 缓存，从 macOS 菜单栏管理。",
+      "value": "把 Mac 变成可持续服务的推理节点，连续批处理提升吞吐、SSD 缓存压低显存占用。",
+      "features": [
+        "连续批处理 continuous batching",
+        "SSD 缓存卸载",
+        "macOS 菜单栏托管管理",
+        "Apple Silicon 优化"
+      ],
+      "scenarios": [
+        "Mac 常驻推理服务",
+        "本地 agent 的 LLM 后端",
+        "多请求并发场景"
+      ],
+      "inputs": [
+        "Apple Silicon Mac",
+        "模型权重与缓存目录",
+        "并发与上下文配置"
+      ],
+      "caveats": [
+        "仅限 macOS/Apple Silicon",
+        "SSD 缓存增加磁盘占用",
+        "长期常驻需关注能耗"
+      ]
+    },
+    "bitcoin/bitcoin": {
+      "tagline": "Bitcoin Core 的集成与预发布分支，比特币网络最主流的全节点实现。",
+      "value": "运行全节点即自主验证区块链，不依赖第三方，是比特币生态的基础设施基石。",
+      "features": [
+        "完整区块链验证",
+        "钱包与交易广播",
+        "P2P 网络节点",
+        "集成/预发布分支用于测试"
+      ],
+      "scenarios": [
+        "运行个人全节点",
+        "开发与测试比特币相关应用",
+        "学习区块链底层原理"
+      ],
+      "inputs": [
+        "足够的磁盘空间与带宽",
+        "节点配置与网络设置",
+        "同步时间预算"
+      ],
+      "caveats": [
+        "初始同步耗时且占空间大",
+        "integration/staging 分支非稳定版",
+        "全节点维护需要持续在线"
+      ]
+    },
+    "Infisical/infisical": {
+      "tagline": "开源平台，统一保护密钥、证书、访问权限与 AI agent 凭据。",
+      "value": "把散落的密钥与凭据集中托管，减少硬编码泄露，并为 agent 提供受控访问。",
+      "features": [
+        "密钥与证书集中管理",
+        "访问控制与审计",
+        "AI agent 凭据托管",
+        "开源可自托管"
+      ],
+      "scenarios": [
+        "团队密钥统一管理",
+        "CI/CD 注入运行时密钥",
+        "为 AI agent 提供受限凭据"
+      ],
+      "inputs": [
+        "团队与项目结构",
+        "密钥/证书清单",
+        "访问策略与角色定义"
+      ],
+      "caveats": [
+        "自托管需自行保障可用性",
+        "主密钥丢失难以恢复",
+        "迁移现有密钥需谨慎规划"
+      ]
+    },
+    "tt-a1i/archify": {
+      "tagline": "把想法、计划或代码库转成交互式图表与单页答案的 Claude Code/Codex Agent Skill。",
+      "value": "用可视化快速理清架构与流程，10 种图表配合架构诊断、故事视频与 PR 讲解，降低理解成本。",
+      "features": [
+        "10 种图表类型",
+        "架构诊断 Architecture Diagnosis",
+        "故事视频生成",
+        "PR 变更讲解",
+        "面向 Claude Code/Codex 的 Skill"
+      ],
+      "scenarios": [
+        "代码库架构梳理",
+        "需求计划可视化",
+        "PR 变更讲解与团队协作"
+      ],
+      "inputs": [
+        "代码库或想法/计划文本",
+        "目标图表类型",
+        "讲解深度与受众设定"
+      ],
+      "caveats": [
+        "图表质量依赖输入信息完整度",
+        "生成内容需人工校验准确性",
+        "Skill 形态依赖对应 agent 环境"
       ]
     }
   }
