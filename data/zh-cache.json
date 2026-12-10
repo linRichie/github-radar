@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1063,6 +1063,29 @@
     "chengqing198-lang/paper-ai-detector": "离线 CPU 运行的学术论文 AI 风险检测工具，支持中英文及双语文本，用自适应局部定位与统计方法标注可疑段落。",
     "LarsJansen/staticmate": "自托管的 PHP 发布后端，通过 MCP 让 AI 助手操作既有静态网站，发布前需人工确认，并支持一键回滚且无需传统 CMS。",
     "o11y-dev/opentelemetry-skill": "面向 AI 辅助可观测性工程的认知架构技能包，把 OpenTelemetry 排障流程与上下文组织成代理可复用的指导规范。",
-    "LeadMagic/gtm-skills": "面向 Claude Code、Codex 与 Copilot 的 GTM 代理技能集，涵盖销售、营销、搜索引擎优化、收入运营与客户调研的执行手册及配套模板。"
+    "LeadMagic/gtm-skills": "面向 Claude Code、Codex 与 Copilot 的 GTM 代理技能集，涵盖销售、营销、搜索引擎优化、收入运营与客户调研的执行手册及配套模板。",
+    "hindsightai/hindsight": "面向 AI 智能体的记忆框架，强调记忆能够随使用而学习演进；项目以 Python 实现，用于为代理应用提供可持续积累的经验上下文。",
+    "mksglu/context-mode": "免费本地插件，把工具输出隔离进沙箱并用 SQLite 全文检索按需取回，减少约九成上下文占用；兼容 Claude Code、Codex 等多种编码代理，且无遥测。",
+    "PurpleDoubleD/locally-uncensored": "桌面端一体化本地 AI 工作室，集成对话、图像与视频生成及编码代理；开源免费，支持 Windows 与 Linux，无需 Docker、终端或云端服务。",
+    "langbot-app/LangBot": "生产级多平台智能机器人开发平台，支持智能体、知识库编排与插件系统，可接入 Discord、Telegram、企业微信、飞书、钉钉、QQ 等即时通讯渠道。",
+    "ethanplusai/sellbird": "开源外联平台，基于用户的 Claude 或 ChatGPT 账号运行，自动寻找目标公司与决策人、验证邮箱、撰写个性化开发信，并处理后续回复。",
+    "XiaomingX/ai-money-maker-handbook": "AI 副业赚钱大集合，整理如何利用人工智能开展副业项目并获取额外收益的思路与实践指南，同时提供中英文版本供不同读者参考。",
+    "Snailclimb/JavaGuide": "Java 面试与后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计以及人工智能应用开发等核心知识点。",
+    "BladesmithNote/DolphinPro": "非官方的 Dolphin 模拟器 Windows 增强版，面向 GameCube 与 Wii 游戏，提供性能优化、安装程序与免安装便携包。",
+    "fiendpelicanmarch/OllamaDesktop": "Ollama 的 Windows 桌面界面，支持本地大模型对话、模型管理、会话历史记录以及便携模式，方便离线使用本地模型。",
+    "RapidMartinRenew/XMRigEnhanced": "XMRig 挖矿程序的 Windows 发行版，面向门罗币与 RandomX 算法，附带配置助手、安装程序和便携包，便于在个人电脑上直接使用。",
+    "RollerWarehouse/YuzuEnhanced": "非官方的 Yuzu 模拟器 Windows 增强版，面向任天堂 Switch 游戏，提供性能优化、显卡预设与便携模式。",
+    "swarmbaserecord93/FreqtradeEnhanced": "Freqtrade 加密货币交易机器人的非官方 Windows 整合包，内置网页界面、FreqAI、示例策略与模拟运行模式，开箱即用。",
+    "erkamyaman/sleepytoken": "在你休息时消耗剩余 AI token 的工具，把笔记中积累的想法自动推进为项目，适合把碎片灵感转化为可运行的代码雏形。",
+    "weightspacelabs/theta": "名为 Theta 的神经网络基础模型项目，使用 Python 开发，公开简介仅说明其定位，具体模型能力与适用范围需查阅仓库文档。",
+    "Misakago/langcore-live2d-studio": "面向 LangCore 的零 SDK WebGL2 Live2D 工作室，内置四十七部件模型绑定、Physics3、本地面部捕捉、五语言界面与代理技能。",
+    "facebookresearch/universal-brain": "Meta 研究院发布的通用脑模型，用单一基础模型统一处理脑电、脑磁、颅内脑电、功能磁共振与近红外光谱等多种神经信号。",
+    "FaceOnLive/Face-Recognition-SDK-ReactNative": "React Native 模块，在安卓与苹果设备本地完成人脸识别与被动活体检测，全程离线运行、不依赖云端服务。",
+    "FaceOnLive/Face-Liveness-Detection-SDK-Windows": "Windows 本地部署的人脸活体检测服务，用单张图片被动识别照片、屏幕翻拍和面具攻击，通过接口对外提供能力。",
+    "marselnenaj/tachyon": "单个 Rust 二进制实现的全球地理编码引擎，支持全球近十吉字节数据量，低内存下仍能高速查询，并可无缝替换 Photon 接口。",
+    "initPM/ai-fraud-risk-engine": "可解释的交易风险评分引擎，用加权启发式规则与模拟决策逻辑识别欺诈，同时尽量减少对正常用户的打扰。",
+    "weijt606/anti-vibe-writing": "面向编码代理的写作技能，去除文本里的模板腔、咨询套话、多余标记与复制痕迹，让中英文表达更像真人写作。",
+    "emrekgn/tailored-resume-skill": "按招聘要求定制简历的代理技能，不虚构经历，输出可编辑文档、适合自动筛选的简历文件，并说明匹配点与差距。",
+    "ever-co/gauzy": "开源企业管理系统，集成企业资源计划、客户关系管理、人力资源、招聘流程与项目管理等模块，适合统一承载日常运营。"
   }
 }
