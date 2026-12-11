@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1091,6 +1091,24 @@
     "Asymptote-Labs/agent-beacon": "面向 AI agent 的跨框架自我改进记忆层，让不同编码工具共享并持续沉淀记忆，附带社区交流入口。",
     "wrong-nebula/sculta": "仅 1.2MB 的纯 Rust 三维建模引擎，作为无头 Blender 的独立替代，为 AI agent 提供 B-rep 建模、命令行与 MCP 服务。",
     "larpcity/larp": "基于 GPL-3.0 的 Xbox Series 到 Windows D3D12 兼容层源码构建，仅提供代码，不含任何游戏文件或素材。",
-    "QwinkleTee/fastsh": "单文件 Rust 可执行程序，集 Windows 10/11 原生命令运行器、智能网页内容提炼与 MCP 服务器于一体。"
+    "QwinkleTee/fastsh": "单文件 Rust 可执行程序，集 Windows 10/11 原生命令运行器、智能网页内容提炼与 MCP 服务器于一体。",
+    "forcedotcom/sf-skills": "Salesforce 官方整理的智能体技能合集，面向 Agentforce Vibes 优化，兼容各类 AI 编程工具，用于构建 Salesforce 应用。",
+    "zed-industries/gpui": "Rust 编写的开源 GPU 加速 UI 框架，融合即时模式与保留模式渲染，为桌面应用提供高性能界面开发能力。",
+    "MiniMax-AI/minimax-code": "MiniMax 推出的编程智能体工具，强调在成本与注意力预算受限的条件下仍能提供高质量的代码生成与协作能力。",
+    "tachyon-cms/tachyoncms": "用 Rust 编写的无头内容管理系统，仅需一个可执行文件和一个 PostgreSQL 数据库即可完成部署与内容管理。",
+    "matheusmongarde/rito": "面向巴西律师事务所的开源管理系统，集成案件期限、DataJud/DJEN 查询、客户、WhatsApp、日程、财务与官网，MIT 免费。",
+    "tiann/iDroid": "在 Android 设备上运行 iOS 应用的开源虚拟机项目，打开应用即可进入 iOS 环境，支持在安卓手机体验苹果生态。",
+    "51bodila/quant-trading-math": "量化交易数学基础资料，按十个层级整理五十个公式与一百四十八个经测试的 Python 函数，并附量化面试题目。",
+    "51bodila/all-uncensored-ai": "在本地电脑或手机上部署无审查大模型的一键方案，自动检测设备、挑选最优模型并通过 Ollama 安装调优，离线免费且注重隐私。",
+    "anomalyco/tear": "基于确定性模拟与模型驱动测试的验证工具，通过可复现的模拟场景帮助开发者检验代码行为是否正确。",
+    "eltirera1986/tumblewick-sim": "Blender 物理模拟工具集，提供布料与刚体预设、墙体物体破碎、后台烘焙队列及缓存管理，可查看占用并清理过期缓存。",
+    "reutalmodil1979/clayvane-sculpt": "Blender 数字雕刻工具包，集成三十六款笔刷、遮罩工作室、雕刻图层、动态拓扑细节预设与一键体素重网格。",
+    "rehihyne1982/cowlick-hair": "Blender 毛发梳理插件，提供四十八种发型与毛发预设，支持梳理引导线、成束与飞散效果，并附带现成毛发着色器。",
+    "maobao-ai/banana3-25d-parallax": "Antigravity 智能体技能，用 Nano Banana 3 将单张平面图分层为 RGBA，生成六十帧每秒的 2.5D 视差短片，保留真实深度。",
+    "lipszuperna1977/quadloom-retopo": "Blender 重拓扑插件，支持四边面重网格、多边形条带、曲面吸附、LOD 生成与网格清理，把高模转为游戏可用四边面。",
+    "orkeveli1976/thicketry-scatter": "Blender 散布笔刷插件，基于几何节点在任意表面绘制草花岩石与树木，支持坡度高度遮罩、图层预设与一键烘焙成几何体。",
+    "gnomisunpu1979/dollyard-camera": "Blender 摄影机工具集，支持搭建滑轨与摇臂、手持抖动、编号镜头切换、移焦动画，并在侧栏计算景深参数。",
+    "ampdonortrolley/antimicrox-Enhanced": "AntiMicroX 3.4.1 的非官方增强版，新增按游戏自动配置、陀螺仪瞄准、宏录制与延迟监控，面向 Windows 手柄玩家。",
+    "Archmorattle/ExplorerPatcher-Enhanced": "ExplorerPatcher 26100.6 的非官方增强分支，提供图形设置界面、预设方案、崩溃保护与一键回滚，适配 Windows 11 系统。"
   }
 }
