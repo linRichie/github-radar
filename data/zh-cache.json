@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1109,6 +1109,33 @@
     "orkeveli1976/thicketry-scatter": "Blender 散布笔刷插件，基于几何节点在任意表面绘制草花岩石与树木，支持坡度高度遮罩、图层预设与一键烘焙成几何体。",
     "gnomisunpu1979/dollyard-camera": "Blender 摄影机工具集，支持搭建滑轨与摇臂、手持抖动、编号镜头切换、移焦动画，并在侧栏计算景深参数。",
     "ampdonortrolley/antimicrox-Enhanced": "AntiMicroX 3.4.1 的非官方增强版，新增按游戏自动配置、陀螺仪瞄准、宏录制与延迟监控，面向 Windows 手柄玩家。",
-    "Archmorattle/ExplorerPatcher-Enhanced": "ExplorerPatcher 26100.6 的非官方增强分支，提供图形设置界面、预设方案、崩溃保护与一键回滚，适配 Windows 11 系统。"
+    "Archmorattle/ExplorerPatcher-Enhanced": "ExplorerPatcher 26100.6 的非官方增强分支，提供图形设置界面、预设方案、崩溃保护与一键回滚，适配 Windows 11 系统。",
+    "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端，整合图集、视频、音声、小说与游戏资源，提供聚合搜索、排行榜、订阅追更、离线下载与隐私保护。",
+    "KeygraphHQ/shannon": "面向 Web 应用与 API 的 AI 渗透测试工具，分析源码识别攻击面并执行真实漏洞利用，在上线前验证安全风险。",
+    "AlexsJones/llmfit": "面向本地硬件的大模型选型工具，收录数百种模型与服务商，一条命令即可找出你的机器能流畅运行的模型。",
+    "MervinPraison/PraisonAI": "可完全离线运行的开源 Python 智能体框架，为强监管团队和本地用户构建私有 AI 助手，数据不出本机。",
+    "antoniaci/blackbird": "开源情报检索工具，支持按用户名和邮箱在多个社交网络中批量查找关联账号，便于身份溯源与调查。",
+    "abhinavxd/libredesk": "单文件部署的开源自助客服台，支持自托管，可轻量替代 Intercom、Zendesk 与 Chatwoot，便于运维并保护客服数据。",
+    "anomalyco/blood": "安全系统编程语言，禁用 unsafe，提供类型化副作用、值语义与自托管编译器，强调编译期可靠性。",
+    "huami1314/Facet": "iOS 钱包卡面与状态栏定制工具，支持自定义卡面与系统外观样式，适配 iOS 16.0 至 27.3 RC 等多个版本。",
+    "hejingzhouai/geminidock": "把 macOS 上的 Gemini.app 任务模式转为无弹窗后台子代理，通过 CLI 与 MCP 供主流编码智能体直接调用。",
+    "lovisdotio/cloud-lab": "基于 WebGL 2 的体积极云渲染实验，支持种子化云层形态、动态气流与实时光照管线。",
+    "zhenbai123/GPT-code-video-skills": "纯代码生成视频的 AI 技能包，整合 662 个开源技能与十类手册，支持反推提示词与逆向拆解，兼容主流模型。",
+    "Exploit-Garbage/Plumb": "面向闭源自托管软件的自主多智能体零日漏洞研究系统，可真实部署并验证远程代码执行，保留完整推理链路。",
+    "Dgkncn/antigravity-breakarmor": "Google Antigravity v4.5 一键部署套件，内置防截断规约、三阶段巩固钩子、更新冻结、健康悬浮窗与无损回滚。",
+    "xsser/agx": "这是一个把 Gemini Web Agent 接入 Antigravity 子代理的桥接工具，结合 Tailscale HTTPS MCP、Vertex AI SDK 与终端 TUI，帮助提升 Antigravity 与 Gemini 的可用配额，并支持在终端中直接调用。",
+    "MemoryRookTunnel/Lossless-Scaling-Desktop": "跨平台图像与视频无损缩放工具，提供多种格式和算法支持，在任意分辨率下保持画面清晰度。",
+    "FONSmartChain/fsc-signet": "用 Elixir 编写的轻量级以太坊密钥管理与 RPC 客户端，支持安全保管私钥并便捷发起链上交易与查询。",
+    "cayden970207/nb3-pixel-character-craft": "开源像素角色生成技能，提供 12 种风格模板与 CC0 双骨骼 IK 人偶，支持等距与俯视角精灵图生成及自动镜像。",
+    "Villageuepincers/GTA6-Vice-City-Port-Research": "非官方 GTA VI 罪恶都市 Windows 移植研究，聚焦图形表现、性能、输入与运行时兼容性分析。",
+    "UniteArrowChaos/GTA6-Vice-City-PC-Research": "探索 GTA 6 罪恶都市非官方 PC 移植方案，记录图形、性能、手柄输入与运行时适配思路。",
+    "WraithRegentBeam/GTA6-Vice-City-Windows-Research": "面向 Windows 的 GTA VI 桌面移植研究项目，系统梳理图形渲染、性能优化、手柄输入与运行时兼容性等关键要点。",
+    "YottaFlamingo/GTA6-Vice-City-Desktop-Research": "非官方 Windows 平台 GTA VI 桌面运行研究，重点关注图形表现、性能、输入设备与运行时兼容性方案，整理相关资料。",
+    "avivgerz-hue/glowup-ui": "开源界面设计技能，在不改变路由、内容与行为的前提下生成和优化网页，兼容 Claude Code、Codex 等。",
+    "syahiidkamil/AI-Agent-Software-Engineer-Atlas": "把 Claude Code 变成资深软件工程师智能体的技能集，支持后台测试、跨项目记忆与 CI/CD，Codex 亦可复用。",
+    "BubbleBrainBB/BB-Video": "纯代码生成讲解视频的智能体技能，内置 37 种视觉风格与旁白，支持横竖屏，适合解说与产品宣传。",
+    "zstech-labs/ai-native-software-maker": "端到端 AI 原生软件交付技能，把模糊想法经六阶段流程转化为可测试、可发布的产品，兼容多编码工具。",
+    "yanhua1010/self-media-content-workflow": "工具无关的模块化自媒体内容技能，覆盖选题、趋势研究、平台文案、短视频、发布与数据分析。",
+    "OthmanAdi/planning-with-files": "面向编码智能体的 Markdown 规划技能，用文件记录任务与测试状态，上下文重置后可续接，适配多款工具。"
   }
 }
