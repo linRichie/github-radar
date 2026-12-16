@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1152,6 +1152,8 @@
     "thita-ai/take-home-assignments": "收录 Anthropic、OpenAI、Stripe 等 170 多家顶级科技公司与大厂的真实笔试题，附练习任务和可直接运行的起步代码。",
     "sahenjp/RustXNG": "基于 SearXNG 搭建的自托管元搜索与知识供给引擎，为 AI 智能体提供聚合检索结果与 grounding 事实支撑能力。",
     "soflomart/proof-of-humanity": "Web4 人类专属网络层：个人身份证明、内容过程证明、反 AI 爬虫代理盾与 2022 年前人类网络封存档案。",
-    "crispens/fanqiecli": "番茄小说下载器与免费在线阅读器，采用单文件命令行实现，无需安装依赖，也可以作为 AI Agent 技能直接调用。"
+    "crispens/fanqiecli": "番茄小说下载器与免费在线阅读器，采用单文件命令行实现，无需安装依赖，也可以作为 AI Agent 技能直接调用。",
+    "saadkamal/opensky": "跨平台开源桌面智能助手，用语音或文字借助 ChatGPT、Gemini Live 来控制电脑，同时覆盖 macOS、Windows 与 Linux 三大平台。",
+    "geohot0199/JEPA": "Python 编写的 JEPA 相关实验项目，作者只留下一句 Here is what you need，没有说明文档，具体用途需要自行查看源码确认。"
   }
 }
