@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1154,6 +1154,24 @@
     "soflomart/proof-of-humanity": "Web4 人类专属网络层：个人身份证明、内容过程证明、反 AI 爬虫代理盾与 2022 年前人类网络封存档案。",
     "crispens/fanqiecli": "番茄小说下载器与免费在线阅读器，采用单文件命令行实现，无需安装依赖，也可以作为 AI Agent 技能直接调用。",
     "saadkamal/opensky": "跨平台开源桌面智能助手，用语音或文字借助 ChatGPT、Gemini Live 来控制电脑，同时覆盖 macOS、Windows 与 Linux 三大平台。",
-    "geohot0199/JEPA": "Python 编写的 JEPA 相关实验项目，作者只留下一句 Here is what you need，没有说明文档，具体用途需要自行查看源码确认。"
+    "geohot0199/JEPA": "Python 编写的 JEPA 相关实验项目，作者只留下一句 Here is what you need，没有说明文档，具体用途需要自行查看源码确认。",
+    "openai/plugins": "OpenAI 官方插件仓库，收录插件规范与示例，供开发者构建和分享代理生态可用的插件。",
+    "danieldaeschle/rusty-teams": "Rust 编写的微软 Teams 原生聊天客户端，界面轻量响应快，适合不想装臃肿官方版的用户。",
+    "shanraisshan/claude-code-best-practice": "从随手 vibe coding 进阶到规范 agentic 工程的最佳实践合集，用实例帮你打磨 Claude Code 用法。",
+    "Zaneris/passenger": "基于 Avalonia 的开源跨平台 C#/.NET IDE，带 Roslyn 编辑器、热重载调试器、性能分析器与 XAML 工具。",
+    "vllm-project/vllm-ascend": "社区维护的 vLLM 华为昇腾硬件插件，让 vLLM 大模型推理顺畅跑在 Ascend NPU 上。",
+    "aquasecurity/trivy": "一站式安全扫描器，覆盖容器、K8s、代码仓库与云环境中的漏洞、错误配置、密钥泄露与 SBOM。",
+    "gofiber/fiber": "受 Express 启发的 Go 高性能 Web 框架，API 简洁易上手，路由、中间件与零内存分配优化开箱即用。",
+    "walidboulanouar/freefall": "开源的 OpenAI Skydive 替代品：macOS 语音加屏幕代理，动口即可自动点击操作，支持接入任意模型。",
+    "lymvista/DeskDive": "仅 16MB 的 Rust 开源 Skydive 替代品，捕获小于 6 毫秒，可接 DeepSeek、Ollama 等任意模型与 MCP。",
+    "ds-kimi/keytremor": "用 MacBook 内置运动传感器推断击键的演示项目，含浏览器游戏、完整评估与防护方案，警示侧信道风险。",
+    "azakhary/humanoit": "开源 3D 角色编辑器，支持身体与面部雕刻、发丝级毛发梳理、服装设计与动画制作。",
+    "icodehq/icode-dive": "开源 Skydive 替代品：语音优先、本地优先的计算机操作框架，给 Claude Code、Codex 等十余款编码代理加上语音。",
+    "RitOnchain/awesome-free-fable": "从 Fable 5 编码轨迹蒸馏的免费本地编程 AI，附 llama.cpp 与 OpenCode 配置教程，无需 API 密钥。",
+    "naklecha/caramel-2": "Caramel-2 语音模型，可直接在 MacBook 上本地运行，为桌面端带来低延迟的实时语音交互能力。",
+    "teee000/Roll-JEPA": "2000 万参数策略在单张 RTX 5090 上仅训练两小时，40 项 LIBERO 联合训练任务成功率即达 96.7%。",
+    "nexu-io/opendesign-tv": "开源短剧生产替代方案，内置 200 多个爆款短剧与动态漫模板和一键改编工作流，适配 20 多款编码代理，主打低成本模型跑量。",
+    "current/matter": "从任何电脑或手机远程操控 Claude Code、Codex 等编码代理的最佳方式，随时随地接着干活。",
+    "joranemla/hotd0g-files": "面向 iOS 15 到 27 的 hotd0g 文件浏览器，Objective-C 编写，为设备端文件管理提供轻量原生方案。"
   }
 }

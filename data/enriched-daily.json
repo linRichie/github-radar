@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "mode": "daily",
   "generatedBy": "workbuddy-automation",
   "note": "上榜项目结构化解读。字段：tagline 一句话定位 / value 核心价值 / features 主要功能 / scenarios 应用场景 / inputs 输入建议 / caveats 使用提醒。内容基于仓库公开信息撰写，仅供参考。",
@@ -4482,6 +4482,95 @@
         "仓库仅一句 OpenAI Plugins 描述，具体清单需进仓库查看",
         "插件能力随 OpenAI 产品策略变动，接口可能调整",
         "Star 数达 9.2k 但文档完备度需自行评估"
+      ]
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "tagline": "从 vibe coding 到 agentic engineering 的 Claude Code 最佳实践教程仓库。",
+      "value": "把零散的提示词技巧整理成可演练的工程化路径，帮助把 Claude Code 用出稳定生产力而不是碰运气。",
+      "features": [
+        "实践清单：覆盖上下文管理、CLAUDE.md、子代理等核心机制的用法示范",
+        "工程化进阶：从随手对话转向可复现的 agentic 工作流",
+        "案例驱动：每个知识点配可上手的练习场景",
+        "持续更新：随 Claude Code 能力演进同步补充实践"
+      ],
+      "scenarios": [
+        "团队想统一 Claude Code 的使用规范与上手路径",
+        "个人从入门到进阶，想把交互式编程升级为代理化工程"
+      ],
+      "inputs": [
+        "Claude Code 环境",
+        "README 中的实践章节与示例工程"
+      ],
+      "caveats": [
+        "实践方法依赖当前版本行为，Claude Code 快速迭代时个别技巧可能需要调整",
+        "效果因任务与代码库而异，照搬不保证复现"
+      ]
+    },
+    "Zaneris/passenger": {
+      "tagline": "用 Avalonia 打造的开源跨平台 C#/.NET IDE，从编辑器到调试器全家桶自带。",
+      "value": "不用装 Visual Studio 或 Rider 也能在 macOS/Linux 上获得完整的 .NET 开发体验，且完全开源。",
+      "features": [
+        "Roslyn 编辑器：代码补全与诊断基于官方编译器",
+        "自带调试器并支持 Hot Reload，改代码即时生效",
+        "CPU 与内存性能分析器定位热点",
+        "Avalonia/WPF XAML 工具与面向编码代理的 MCP 服务器"
+      ],
+      "scenarios": [
+        "非 Windows 环境下的 C#/.NET 日常开发",
+        "想用轻量开源工具链替代大型商业 IDE"
+      ],
+      "inputs": [
+        ".NET SDK",
+        "C#/.NET 项目解决方案或 csproj"
+      ],
+      "caveats": [
+        "项目较新，成熟度与插件生态不及 Visual Studio/Rider",
+        "复杂解决方案或特定调试场景可能仍有兼容缺口"
+      ]
+    },
+    "vllm-project/vllm-ascend": {
+      "tagline": "社区维护的 vLLM 华为昇腾硬件插件，让推理跑上 Ascend NPU。",
+      "value": "为 vLLM 生态补上昇腾算力入口，让国内 NPU 用户以相近方式复用 vLLM 的调度与推理能力。",
+      "features": [
+        "以插件形式接入 vLLM，无需改动上游主体",
+        "面向华为 Ascend NPU 的算子适配与调优",
+        "社区共建，随昇腾 CANN 与 vLLM 版本同步演进",
+        "保持 vLLM 既有 API 与使用习惯"
+      ],
+      "scenarios": [
+        "在昇腾集群上部署大模型推理服务",
+        "国产生态项目需要 NPU 版高吞吐推理引擎"
+      ],
+      "inputs": [
+        "华为 Ascend NPU 硬件与对应 CANN 驱动",
+        "vLLM 环境",
+        "Hugging Face 格式模型权重"
+      ],
+      "caveats": [
+        "硬件插件进度受 CANN 与昇腾型号约束，功能覆盖与 CUDA 版本存在差距",
+        "版本兼容需关注插件与 vLLM 上游的配套关系"
+      ]
+    },
+    "gofiber/fiber": {
+      "tagline": "受 Express 启发的 Go 高性能 Web 框架，API 友好、零内存分配路由。",
+      "value": "给 Go 开发者一个上手快、心智负担低的 Web 框架，写出 Express 风格代码同时保住 Go 的性能优势。",
+      "features": [
+        "fasthttp 底座：路由与中间件设计追求零内存分配",
+        "Express 风格 API，前端/Node 背景开发者易迁移",
+        "中间件生态丰富，含限流、CORS、会话等常用件",
+        "静态文件、模板引擎、WebSocket 等开箱即用"
+      ],
+      "scenarios": [
+        "高并发 REST API 与后端服务",
+        "从 Node.js/Express 迁移到 Go 的团队"
+      ],
+      "inputs": [
+        "Go 1.2x 环境",
+        "go get 引入 fiber 依赖后编写 handler"
+      ],
+      "caveats": [
+        "基于 fasthttp 而非 net/http，部分标准库中间件与 HTTP/2 语义存在差异",
+        "极高性能场景需按官方文档核对兼容性"
       ]
     }
   }
