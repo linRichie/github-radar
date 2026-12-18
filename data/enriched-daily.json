@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "mode": "daily",
   "generatedBy": "workbuddy-automation",
   "note": "上榜项目结构化解读。字段：tagline 一句话定位 / value 核心价值 / features 主要功能 / scenarios 应用场景 / inputs 输入建议 / caveats 使用提醒。内容基于仓库公开信息撰写，仅供参考。",
@@ -4571,6 +4571,76 @@
       "caveats": [
         "基于 fasthttp 而非 net/http，部分标准库中间件与 HTTP/2 语义存在差异",
         "极高性能场景需按官方文档核对兼容性"
+      ]
+    },
+    "google-gemini/gemini-skills": {
+      "tagline": "谷歌官方维护的 Gemini 技能集，覆盖 API、SDK 与模型/智能体交互的规范用法。",
+      "value": "把 Gemini 调用的最佳实践沉淀成可直接挂载的技能，避免各项目重复踩 API 与 Agent 交互的坑。",
+      "features": [
+        "覆盖 Gemini API 与 SDK 的官方调用模式",
+        "包含模型与智能体交互的技能模板",
+        "Python 实现可直接集成进现有 Agent 项目",
+        "由 google-gemini 官方组织维护"
+      ],
+      "scenarios": [
+        "基于 Gemini 构建智能体的项目快速起步",
+        "统一团队内 Gemini 调用规范",
+        "排查模型与 Agent 交互问题时的参考实现"
+      ],
+      "inputs": [
+        "Gemini API 密钥",
+        "已有的 Python 项目或 Agent 代码"
+      ],
+      "caveats": [
+        "与 Gemini API 版本强相关，需跟随官方更新",
+        "主要面向 Python 生态，其他语言需自行适配"
+      ]
+    },
+    "commaai/openpilot": {
+      "tagline": "comma.ai 出品的开源机器人操作系统，当前聚焦 300 多款车型的驾驶辅助升级。",
+      "value": "把开源驾驶辅助方案带给大众车主，直接在受支持的量产车上运行，是自动驾驶领域最具代表性的开源项目之一。",
+      "features": [
+        "支持 300 多款量产车的驾驶辅助升级",
+        "提供车道保持与自适应巡航等辅助功能",
+        "开源硬件 comma 3X 与软件体系配套",
+        "活跃的社区持续扩展兼容车型列表"
+      ],
+      "scenarios": [
+        "受支持车主升级驾驶辅助体验",
+        "自动驾驶研究者获取真实车载系统实现",
+        "汽车机器人操作系统方向的工程参考"
+      ],
+      "inputs": [
+        "受支持的量产车型与 comma 硬件",
+        "openpilot 系统镜像与安装工具"
+      ],
+      "caveats": [
+        "仅为驾驶辅助而非自动驾驶，驾驶员须全程监管",
+        "车型兼容性以官方列表为准，安装涉及车辆改装风险"
+      ]
+    },
+    "aquasecurity/trivy": {
+      "tagline": "Aqua Security 开源的一站式安全扫描器，覆盖漏洞、配置、密钥、SBOM 等多类风险。",
+      "value": "一个工具扫完容器镜像、Kubernetes、代码仓库和云环境的常见安全问题，CI/CD 安全门禁的事实标准之一。",
+      "features": [
+        "扫描容器镜像与文件系统中的已知漏洞",
+        "检测 K8s 与 IaC 的错误配置",
+        "发现代码与镜像中泄漏的密钥",
+        "生成 SBOM 软件物料清单",
+        "支持代码仓库与云环境扫描"
+      ],
+      "scenarios": [
+        "CI/CD 流水线中的镜像安全门禁",
+        "K8s 集群配置合规巡检",
+        "开源依赖引入前的 SBOM 与漏洞评估"
+      ],
+      "inputs": [
+        "容器镜像、文件系统或 Git 仓库地址",
+        "Kubernetes 集群或 Terraform/IaC 配置"
+      ],
+      "caveats": [
+        "漏洞数据库需保持更新，离线环境要额外配置镜像",
+        "扫描结果需人工甄别误报后再设置阻断策略"
       ]
     }
   }
