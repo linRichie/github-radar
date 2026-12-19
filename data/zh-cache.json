@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1185,6 +1185,19 @@
     "CSS-Electronics/can-bus-reverse-engineering-skills": "面向 Claude Code 的 CAN 总线逆向技能集，借助 CANsub 接口把总线信号逆向还原成 DBC 文件，适合汽车调试场景。",
     "O2eg/prompt-and-agent-engineering": "提示词工程与智能体开发实战指南，从编写与评估提示词，到用规格说明、项目指令和代码评审引导编程 Agent。",
     "anmolnagpal/devops-skills": "为 Claude Code、Cursor、Codex 等 AI 编码智能体准备的 DevOps 与安全技能集，覆盖 Terraform、K8s、CVE 分级、OWASP 与 FinOps，规则 ID 稳定并经评测验证。",
-    "pqthangv/AutoInternshipClaude": "一组 Claude 与 ChatGPT 技能，可自动找实习、定制简历、填写申请并跟踪进度，号称 4 天投递 400 份申请。"
+    "pqthangv/AutoInternshipClaude": "一组 Claude 与 ChatGPT 技能，可自动找实习、定制简历、填写申请并跟踪进度，号称 4 天投递 400 份申请。",
+    "51bodila/101-percent-of-astra-6.3": "GPT-6.3 Astra 模型完整能力开启配置模板，按 OpenAI 工程师推荐方式一键安装，内置完整 AGENTS.md 配置。",
+    "Leonxlnx/cinetic": "用代码生成电影级产品发布影片与动效设计的工具，由编码智能体执导，面向产品发布与演示场景。",
+    "NVIDIA/physicsnemo": "NVIDIA 开源的物理 AI 框架，支持物理机器学习模型的研究、实现、训练与部署，覆盖科研与工程仿真场景。",
+    "arkanapatrick/AI-Waifu-Generator": "AI 二次元伴侣生成器，可创建会聊天、有记忆、能发图片的虚拟角色，无需代码，面向成人用户。",
+    "erlansandi76/AI-Futa-Manhwa-Generator": "AI 动漫角色生成器，支持无限制风格的漫画人物创建，附带对话、图片与短视频生成，仅限成人用户使用。",
+    "fastrepl/anarlog": "本地优先的开源 AI 会议笔记，无需会议机器人，数据存本地 SQLite，支持自带密钥，Rust 实现的 Granola 替代品。",
+    "jd-opensource/AnyDive": "京东开源的万物操控智能体框架，支持对电脑、手机与机器人的实时语音控制，可打断的统一交互方案。",
+    "jonathanmuller/NoModem": "在 5 美元 ESP32-S3 上实现 LTE 通信：无需调制解调器芯片与 SIM 卡，Wi-Fi 射频变身软件定义 LTE 手机，附基站扫描。",
+    "liunor/nlp-agent": "AI 驱动的 NLP 学习教学平台，覆盖对话练习、知识内容与服务可观测性，面向教学与自学者。",
+    "stefaniaeth2/uncensored-ai-photo-video-generator": "免费 AI 图片与视频生成工具宣传站，主打真实感效果与快速生成，无审查限制，面向个人用户。",
+    "unitycatalog/unitycatalog": "面向数据与 AI 的开放多模态元数据目录，统一管理表、文件、模型与函数，支持多引擎接入。",
+    "web-casa/divemakeup": "约 30 MB 的开源 Go 版 Skydive 替代品，支持实时语音与点击式屏幕标注，默认只读，自带密钥并兼容 MCP。",
+    "xuliang2024/lowb": "AI 订阅卡网比价与 API 中转站监控雷达，聚合 1400+ 卡网报价，对比主流 AI 订阅最低价与 90 天价格历史。"
   }
 }
