@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1198,6 +1198,30 @@
     "stefaniaeth2/uncensored-ai-photo-video-generator": "免费 AI 图片与视频生成工具宣传站，主打真实感效果与快速生成，无审查限制，面向个人用户。",
     "unitycatalog/unitycatalog": "面向数据与 AI 的开放多模态元数据目录，统一管理表、文件、模型与函数，支持多引擎接入。",
     "web-casa/divemakeup": "约 30 MB 的开源 Go 版 Skydive 替代品，支持实时语音与点击式屏幕标注，默认只读，自带密钥并兼容 MCP。",
-    "xuliang2024/lowb": "AI 订阅卡网比价与 API 中转站监控雷达，聚合 1400+ 卡网报价，对比主流 AI 订阅最低价与 90 天价格历史。"
+    "xuliang2024/lowb": "AI 订阅卡网比价与 API 中转站监控雷达，聚合 1400+ 卡网报价，对比主流 AI 订阅最低价与 90 天价格历史。",
+    "google/GNM": "Google 开源的参数化人体模型与感知技术生态，首个组件为 GNM 头部模型，面向 3D 视觉与人体数字化研究。",
+    "HiveForensics-AI/knolo-core": "AI 智能体共享知识的开放框架，把知识打包成可验证的知识镜像，经 MCP 本地挂载并可证明引用，无需向量数据库。",
+    "antirez/ds4": "antirez 亲手打造的 DeepSeek 4 Flash 与 PRO 本地推理引擎，原生支持 Metal、CUDA 与 ROCm 三大后端，离线跑大模型。",
+    "0x4m4/hexstrike-ai": "网络安全 MCP 服务器，让 Claude、GPT 等智能体自主调用 150 余款安全工具，用于自动化渗透测试与漏洞挖掘。",
+    "seemoo-lab/openhaystack": "自建 AirTag 的开源框架，借助苹果 Find My 庞大网络追踪个人蓝牙设备，适合防丢失定位与 DIY 硬件玩法。",
+    "immich-app/immich": "高性能自托管照片与视频管理方案，支持多端备份、智能搜索与时间线，替代 Google Photos 的热门选择。",
+    "HKUDS/Vibe-Trading": "港大团队出品的个人 AI 交易智能体，把行情分析、策略推演与交易执行交给多智能体协作完成。",
+    "heartchameleonneedle/Lossless-Scaling-2026": "无损缩放工具仓库页，支持图像视频无损放大，多算法保证任意分辨率清晰度，常用于游戏超分场景。",
+    "Bndrwe/bob": "为 AI 智能体打造的 3D 建模、光照与路径追踪引擎，单文件仅 1.02 MB，号称比 Blender 最快快 497 倍。",
+    "the-shop/mitnc": "MIT + No Claude 许可证 MITNC-1.0，在标准 MIT 条款上排除 Anthropic 公司使用，是带针对性限制的开源许可证。",
+    "anbianpatrick/AI-Manga-Girl-Generator": "AI 漫画少女生成器：浏览器内设计专属动漫女主角并按需生成图片，含角色聊天，成人向内容限 18 岁以上。",
+    "julianpatrick73/Anime-AI-Image-Video-Generator": "动漫 AI 图像与视频生成器：浏览器内创建动漫角色、聊天并生成动漫风图片视频，非流媒体站点，限 18 岁以上。",
+    "challmy/Sharkode": "用手机或平板接手电脑上的 Codex 与 Cursor 会话，查看进度、语音回复并远程操作，支持 iOS 与 Android，限个人非商用。",
+    "andrianapoplavskaya923-arch/ai-video-training": "汇集 2026 年各类 AI 图像与视频生成器链接的导航清单，免注册直达，内容偏成人向生成工具。",
+    "matheusmongarde/central": "用一支 AI 智能体团队接管公司运营：社媒、销售、策略与执行，含 38 个葡萄牙语技能，可部署于本地、VPS 或 Vercel。",
+    "erkamyaman/unslop-anything": "专治 AI 味界面的智能体技能，自动发现并修复移动端与网页应用里的 AI 生成感 UI 问题，兼顾可访问性。",
+    "LemonFace0309/charles-skills": "面向 Claude Code 与 Codex 的技能合集，涵盖设计工艺、短视频剪辑与效率工具，收录作者视频演示过的全部技能。",
+    "Jain-naledi/world-machine-basic": "Windows 桌面程序化地形生成工具，提供节点式侵蚀模拟、分形噪声叠加与高度图导出，面向关卡设计师与环境美术。",
+    "Gustavojia07/visual-data-tools-datagraph": "Windows 图表与数据可视化工具，支持表格数据导入、交互式图表搭建并导出为图片格式，适合快速数据展示。",
+    "judithkelly1985/erwin-data-modeler": "源自 Quest 的 erWin 数据建模工具 Windows 版资料库，用于设计并文档化数据库，含模型对比与标准化图表功能。",
+    "vsymbol/onebis": "开源跨平台稿件与内容营销工作台，统一管理多平台稿件、发布记录与内容营销资料，支持自建部署。",
+    "aileron-tech/wingbox": "为 AI 编码智能体与 CI/CD 提供本地代码图谱与离线质量门禁，覆盖多语言影响面分析和 25 条规则，零 LLM 调用。",
+    "adramelech/MyXterm": "免费开源的跨平台 SSH 客户端与连接管理器，支持标签页 SSH、SFTP、隧道、X11、RDP 与 VNC，可作 MobaXterm 替代。",
+    "hoanganh8389/open-ketoan": "越南开发者开源的 ERP 快速起步模板：内网 ERP、POS、销售、CRM 与采购人事管理开箱即用，无需从零搭建会计逻辑。"
   }
 }
