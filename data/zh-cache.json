@@ -1226,6 +1226,23 @@
     "Ray-lea/Argus": "用 Rust 与 GPUI Kit 构建的现代 Windows 任务管理器，界面简洁、性能轻量，可替代系统自带管理器。",
     "emberian/swarmholler": "离线检索 Anna’s Archive 等图书与论文目录，可通过 BT 获取单文件，或按 DOI 查找开放获取 PDF。",
     "nexu-io/opentv": "开源短视频与动态漫生成平台，内置 200+ 模板、一键 remix，适配 20+ 编码 agent，支持本地零成本出片。",
-    "khanhduytran0/3uFPSync": "独立脚本，将 3uTools 的 FairPlay 凭据安装到设备，实现已下架应用的永久签名安装。"
+    "khanhduytran0/3uFPSync": "独立脚本，将 3uTools 的 FairPlay 凭据安装到设备，实现已下架应用的永久签名安装。",
+    "1jehuang/jcode": "Rust 编写的高性能编码 Agent 调度框架，专为重度多 Agent 并发开发工作流打造。",
+    "openhackai/OpenHack": "开源渗透测试工具集，整合自动化攻击链与安全测试能力，供安全人员评估系统漏洞。",
+    "RitOnchain/opentick": "原生二进制的开源 TradingView 替代品，提供本地化图表与行情分析，无网页依赖。",
+    "TestingSpecialist999/Global-AI-API-Gateway-Rankings": "汇总 AI 中转与大模型 API 中转站排行信息，帮助国内用户对比 GPT 中转服务质量。",
+    "ChipBeeRegister/Lossless-Scaling-2026": "通用图像与视频无损缩放应用，支持分辨率提升与帧生成，常用于游戏画质增强。",
+    "soci-art/3uFPSync-iOS": "移植 3uFPSync 至 iOS，可永久安装 LocalDevVPN 并内置回环，安装时需连接 Wi-Fi。",
+    "Sudhendra/pretrain-index": "Markdown 优先的预训练知识库与轻量图谱，收录 354 份规格与 1450 条关联边，便于检索。",
+    "LEXUGE/robotic": "封锁已知 Anthropic 来源网络的工具，用于网络层访问控制与流量过滤。",
+    "LossIess-Scaling-Download-Port/.github": "Windows 游戏增强工具 Lossless Scaling 的下载镜像仓库，提供无损缩放功能介绍与入口。",
+    "yyexee/nasdaq": "开源 Python 命令行工具，报告纳斯达克综合指数等行情数据，便于投资者快速查询走势。",
+    "bharinosha/stock-market": "单一 Python CLI 的股票市场仪表盘，覆盖标普 500、纳斯达克综合与道琼斯三大指数。",
+    "binkljinokef/tesla-stock": "开源 Python 工具，分析特斯拉 TSLA 股价走势，内置 RSI 等常用技术指标计算。",
+    "joranemla/tradingview": "纯 Python 实现的 TradingView 风格指标引擎，支持 RSI、MACD、布林带等经典指标。",
+    "omnimux-ai/omnimux-client": "开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解与多轨剪辑。",
+    "ivan-magda/mobile-design-skills": "面向 iOS 液态玻璃与 Android Material 3 的移动端设计技能集，让界面告别 AI 生成感。",
+    "allswebtech/hoprig": "一站式仪表盘管理多台机器上的 Claude Code 与 OpenCode，经 GitHub 同步项目并支持手机操作。",
+    "ExplosiveCoderflome/ani-book-skill": "中英长篇小说创作 Agent 技能，支持手稿导入、断点续读、情节追踪与一致性校验修订。"
   }
 }
