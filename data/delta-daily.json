@@ -1,186 +1,290 @@
 {
- "generated_at": "2026-12-21T03:51:02+08:00",
+ "generated_at": "2026-12-22T06:53:32+08:00",
  "mode": "daily",
  "window_days": 3,
- "window_start": "2026-12-18",
+ "window_start": "2026-12-19",
  "candidates": 80,
- "matched": 22,
+ "matched": 36,
  "items": [
   {
    "full": "walidboulanouar/freefall",
-   "stars": 35815,
-   "stars_then": 25092,
-   "delta": 10723,
-   "delta_pct": 42.7,
-   "since": "2026-12-18 04:21"
+   "stars": 38449,
+   "stars_then": 30138,
+   "delta": 8311,
+   "delta_pct": 27.6,
+   "since": "2026-12-19 04:22"
   },
   {
    "full": "stablyai/orca",
-   "stars": 198603,
-   "stars_then": 191651,
-   "delta": 6952,
-   "delta_pct": 3.6,
-   "since": "2026-12-18 04:21"
+   "stars": 201914,
+   "stars_then": 194274,
+   "delta": 7640,
+   "delta_pct": 3.9,
+   "since": "2026-12-19 04:22"
   },
   {
    "full": "ccch1mneyyy/dsh-Go",
-   "stars": 67146,
-   "stars_then": 61425,
-   "delta": 5721,
-   "delta_pct": 9.3,
-   "since": "2026-12-18 04:21"
+   "stars": 68815,
+   "stars_then": 63490,
+   "delta": 5325,
+   "delta_pct": 8.4,
+   "since": "2026-12-19 04:22"
   },
   {
    "full": "Leonxlnx/cinetic",
-   "stars": 6589,
+   "stars": 8729,
    "stars_then": 3831,
-   "delta": 2758,
-   "delta_pct": 72.0,
+   "delta": 4898,
+   "delta_pct": 127.9,
    "since": "2026-12-19 04:22"
   },
   {
    "full": "wrong-nebula/sculta",
-   "stars": 33892,
-   "stars_then": 31162,
-   "delta": 2730,
-   "delta_pct": 8.8,
-   "since": "2026-12-18 04:21"
+   "stars": 35230,
+   "stars_then": 32195,
+   "delta": 3035,
+   "delta_pct": 9.4,
+   "since": "2026-12-19 04:22"
   },
   {
    "full": "morluto/rea",
-   "stars": 505527,
-   "stars_then": 502804,
-   "delta": 2723,
-   "delta_pct": 0.5,
-   "since": "2026-12-18 04:21"
+   "stars": 506749,
+   "stars_then": 503866,
+   "delta": 2883,
+   "delta_pct": 0.6,
+   "since": "2026-12-19 04:22"
   },
   {
    "full": "BaaRai/ARTEX",
-   "stars": 47532,
-   "stars_then": 44963,
-   "delta": 2569,
-   "delta_pct": 5.7,
-   "since": "2026-12-18 04:21"
-  },
-  {
-   "full": "affaan-m/ECC",
-   "stars": 325660,
-   "stars_then": 324302,
-   "delta": 1358,
-   "delta_pct": 0.4,
-   "since": "2026-12-18 04:21"
-  },
-  {
-   "full": "pbakaus/impeccable",
-   "stars": 128840,
-   "stars_then": 127714,
-   "delta": 1126,
-   "delta_pct": 0.9,
-   "since": "2026-12-18 04:21"
+   "stars": 48718,
+   "stars_then": 46035,
+   "delta": 2683,
+   "delta_pct": 5.8,
+   "since": "2026-12-19 04:22"
   },
   {
    "full": "Graphify-Labs/graphify",
-   "stars": 163158,
+   "stars": 163595,
    "stars_then": 162425,
-   "delta": 733,
-   "delta_pct": 0.5,
+   "delta": 1170,
+   "delta_pct": 0.7,
    "since": "2026-12-19 04:22"
   },
   {
    "full": "Leonxlnx/taste-skill",
-   "stars": 131637,
+   "stars": 132048,
    "stars_then": 130967,
-   "delta": 670,
-   "delta_pct": 0.5,
+   "delta": 1081,
+   "delta_pct": 0.8,
    "since": "2026-12-19 04:22"
-  },
-  {
-   "full": "farion1231/cc-switch",
-   "stars": 162759,
-   "stars_then": 162109,
-   "delta": 650,
-   "delta_pct": 0.4,
-   "since": "2026-12-18 04:21"
   },
   {
    "full": "NousResearch/hermes-agent",
-   "stars": 274821,
+   "stars": 275199,
    "stars_then": 274523,
-   "delta": 298,
-   "delta_pct": 0.1,
+   "delta": 676,
+   "delta_pct": 0.2,
    "since": "2026-12-20 03:34"
+  },
+  {
+   "full": "nextlevelbuilder/ui-ux-pro-max-skill",
+   "stars": 166454,
+   "stars_then": 166012,
+   "delta": 442,
+   "delta_pct": 0.3,
+   "since": "2026-12-21 03:51"
   },
   {
    "full": "garrytan/gstack",
-   "stars": 145121,
+   "stars": 145277,
    "stars_then": 144840,
-   "delta": 281,
-   "delta_pct": 0.2,
+   "delta": 437,
+   "delta_pct": 0.3,
    "since": "2026-12-19 04:22"
+  },
+  {
+   "full": "firecrawl/firecrawl",
+   "stars": 222721,
+   "stars_then": 222308,
+   "delta": 413,
+   "delta_pct": 0.2,
+   "since": "2026-12-21 03:51"
   },
   {
    "full": "thedotmack/claude-mem",
-   "stars": 123578,
+   "stars": 123724,
    "stars_then": 123336,
-   "delta": 242,
-   "delta_pct": 0.2,
+   "delta": 388,
+   "delta_pct": 0.3,
    "since": "2026-12-19 04:22"
-  },
-  {
-   "full": "open-webui/open-webui",
-   "stars": 161589,
-   "stars_then": 161361,
-   "delta": 228,
-   "delta_pct": 0.1,
-   "since": "2026-12-18 04:21"
   },
   {
    "full": "harry0703/MoneyPrinterTurbo",
-   "stars": 149986,
+   "stars": 150160,
    "stars_then": 149826,
-   "delta": 160,
-   "delta_pct": 0.1,
+   "delta": 334,
+   "delta_pct": 0.2,
    "since": "2026-12-20 03:34"
+  },
+  {
+   "full": "Ebony-Vinyl/dsh-our-free-model",
+   "stars": 100574,
+   "stars_then": 100249,
+   "delta": 325,
+   "delta_pct": 0.3,
+   "since": "2026-12-21 03:41"
   },
   {
    "full": "addyosmani/agent-skills",
-   "stars": 125906,
+   "stars": 126068,
    "stars_then": 125768,
-   "delta": 138,
+   "delta": 300,
+   "delta_pct": 0.2,
+   "since": "2026-12-20 03:34"
+  },
+  {
+   "full": "gary23w/f-ck_data_brokers",
+   "stars": 11220,
+   "stars_then": 10984,
+   "delta": 236,
+   "delta_pct": 2.1,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "alesha-pro/llm.asm",
+   "stars": 9332,
+   "stars_then": 9199,
+   "delta": 133,
+   "delta_pct": 1.4,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "ollama/ollama",
+   "stars": 190969,
+   "stars_then": 190855,
+   "delta": 114,
+   "delta_pct": 0.1,
+   "since": "2026-12-21 03:51"
+  },
+  {
+   "full": "EL4CTEO/fast-anything",
+   "stars": 8140,
+   "stars_then": 8041,
+   "delta": 99,
+   "delta_pct": 1.2,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "n8n-io/n8n",
+   "stars": 214878,
+   "stars_then": 214780,
+   "delta": 98,
+   "delta_pct": 0.0,
+   "since": "2026-12-21 03:51"
+  },
+  {
+   "full": "langchain-ai/langchain",
+   "stars": 151038,
+   "stars_then": 150949,
+   "delta": 89,
    "delta_pct": 0.1,
    "since": "2026-12-20 03:34"
   },
   {
-   "full": "langchain-ai/langchain",
-   "stars": 150993,
-   "stars_then": 150949,
-   "delta": 44,
-   "delta_pct": 0.0,
-   "since": "2026-12-20 03:34"
+   "full": "kaankiziltug/logo-design-skill",
+   "stars": 9784,
+   "stars_then": 9705,
+   "delta": 79,
+   "delta_pct": 0.8,
+   "since": "2026-12-21 03:41"
   },
   {
    "full": "huggingface/transformers",
-   "stars": 170056,
+   "stars": 170097,
    "stars_then": 170018,
-   "delta": 38,
+   "delta": 79,
    "delta_pct": 0.0,
    "since": "2026-12-20 03:34"
   },
   {
+   "full": "langgenius/dify",
+   "stars": 163476,
+   "stars_then": 163403,
+   "delta": 73,
+   "delta_pct": 0.0,
+   "since": "2026-12-21 03:51"
+  },
+  {
+   "full": "openfilm/openfilm",
+   "stars": 11044,
+   "stars_then": 10981,
+   "delta": 63,
+   "delta_pct": 0.6,
+   "since": "2026-12-21 03:41"
+  },
+  {
    "full": "Significant-Gravitas/AutoGPT",
-   "stars": 188647,
+   "stars": 188665,
    "stars_then": 188610,
-   "delta": 37,
+   "delta": 55,
    "delta_pct": 0.0,
    "since": "2026-12-19 04:22"
   },
   {
-   "full": "Snailclimb/JavaGuide",
-   "stars": 159924,
-   "stars_then": 159909,
-   "delta": 15,
+   "full": "f/prompts.chat",
+   "stars": 180486,
+   "stars_then": 180431,
+   "delta": 55,
    "delta_pct": 0.0,
-   "since": "2026-12-18 04:21"
+   "since": "2026-12-21 03:51"
+  },
+  {
+   "full": "qybaihe/bla",
+   "stars": 9077,
+   "stars_then": 9027,
+   "delta": 50,
+   "delta_pct": 0.6,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "microsoft/TokenEconomizer",
+   "stars": 9576,
+   "stars_then": 9533,
+   "delta": 43,
+   "delta_pct": 0.5,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "haydenschmitty/floorplan",
+   "stars": 8596,
+   "stars_then": 8557,
+   "delta": 39,
+   "delta_pct": 0.5,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "alchaincyf/huashu-art-motion",
+   "stars": 8973,
+   "stars_then": 8938,
+   "delta": 35,
+   "delta_pct": 0.4,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "vercel-labs/ui",
+   "stars": 9195,
+   "stars_then": 9172,
+   "delta": 23,
+   "delta_pct": 0.3,
+   "since": "2026-12-21 03:41"
+  },
+  {
+   "full": "rehan-remade/universal-modder",
+   "stars": 10276,
+   "stars_then": 10264,
+   "delta": 12,
+   "delta_pct": 0.1,
+   "since": "2026-12-21 03:41"
   }
  ]
 }
