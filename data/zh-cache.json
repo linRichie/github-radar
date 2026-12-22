@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1243,6 +1243,19 @@
     "omnimux-ai/omnimux-client": "开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解与多轨剪辑。",
     "ivan-magda/mobile-design-skills": "面向 iOS 液态玻璃与 Android Material 3 的移动端设计技能集，让界面告别 AI 生成感。",
     "allswebtech/hoprig": "一站式仪表盘管理多台机器上的 Claude Code 与 OpenCode，经 GitHub 同步项目并支持手机操作。",
-    "ExplosiveCoderflome/ani-book-skill": "中英长篇小说创作 Agent 技能，支持手稿导入、断点续读、情节追踪与一致性校验修订。"
+    "ExplosiveCoderflome/ani-book-skill": "中英长篇小说创作 Agent 技能，支持手稿导入、断点续读、情节追踪与一致性校验修订。",
+    "NVIDIA/garak": "NVIDIA 开源的 LLM 漏洞扫描器，系统化检测大模型在提示注入、越狱等风险场景下的安全漏洞。",
+    "HuskerMinion/techo5": "Echo Show 5 开源固件：Alpine Linux 替换 Android、移除 Alexa，变成本地语音管家。",
+    "deepseek-ai/3FS": "DeepSeek 开源的高性能分布式文件系统，专为 AI 训练与推理工作负载的高并发读写挑战设计。",
+    "MengTo/Skills": "面向设计师与开发者的 AI 智能体技能包，覆盖 Codex、Claude、Cursor 等主流编程工具。",
+    "whstudio123/ChipCell": "在 ESP32-S31 单芯片上实现 LTE 基站：认证测试 SIM 后经 4G 向手机提供服务，已在屏蔽实验室验证。",
+    "cicinauramaya/NemesIIS-Mitigation": "IIS/ASP.NET 的 NemesIIS RCE 漏洞（CVE-2026-142748）自动化缓解、加固与修复工具。",
+    "qybaihe/skyphone": "单二进制 Rust CLI：WebRTC 串流安卓屏幕到 ChatGPT Skydive 引擎，实时执行语音或文字指令。",
+    "3merillon/mote": "用 WebGPU 直接从密度场渲染高斯泼溅的整片世界，无需网格建模即可在浏览器呈现可漫游三维场景。",
+    "math-fournity/jailbreaks": "破甲资源收藏库，汇集针对大模型的安全测试与越狱提示词等研究资料。",
+    "codejunkie99/zerochrome": "实验性零浏览器视频引擎 Rattle：337 KB ELF，纯引擎 150.65 fps，内存仅 9.25 MiB。",
+    "mihawk-99/PS5_Mariachii": "从零自研的 PS5 NX2 模拟器，独立实现而非 Lichii 或任何 Yuzu 衍生项目的分支。",
+    "ycwdjb599-hub/ThreadFit": "基于 C++ 与 WebAssembly 的浏览器内布料模拟，支持自由裁剪、多层衣物、风力与惯性交互体验。",
+    "zenstory-ai/oh-story": "网文写作 Agent 技能包：扫榜拆文、大纲细纲、连载伏笔追踪与去 AI 味，适配 Claude Code。"
   }
 }
