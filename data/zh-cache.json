@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1256,6 +1256,19 @@
     "codejunkie99/zerochrome": "实验性零浏览器视频引擎 Rattle：337 KB ELF，纯引擎 150.65 fps，内存仅 9.25 MiB。",
     "mihawk-99/PS5_Mariachii": "从零自研的 PS5 NX2 模拟器，独立实现而非 Lichii 或任何 Yuzu 衍生项目的分支。",
     "ycwdjb599-hub/ThreadFit": "基于 C++ 与 WebAssembly 的浏览器内布料模拟，支持自由裁剪、多层衣物、风力与惯性交互体验。",
-    "zenstory-ai/oh-story": "网文写作 Agent 技能包：扫榜拆文、大纲细纲、连载伏笔追踪与去 AI 味，适配 Claude Code。"
+    "zenstory-ai/oh-story": "网文写作 Agent 技能包：扫榜拆文、大纲细纲、连载伏笔追踪与去 AI 味，适配 Claude Code。",
+    "NVIDIA/NOCA": "英伟达开源的计算机操作智能体与命令行工具，可在隔离的目标机器上完成桌面、浏览器与终端的自动化任务。",
+    "kalil0321/reverse-api-engineer": "把任意网站逆向生成带类型定义的 API 客户端，可直接接入 Claude Code、Codex、Cursor 等编码工具使用。",
+    "twbs/bootstrap": "全球最流行的前端样式框架，提供响应式、移动优先的 HTML、CSS 与 JavaScript 组件体系，快速搭建现代网页。",
+    "earendil-works/pi": "一体化 AI 智能体工具包：统一各家大模型 API，内置 agent 循环、终端界面与编码智能体命令行，开箱即用。",
+    "vitejs/vite": "下一代前端构建工具，以极速冷启动与热更新著称，覆盖主流框架的开发与打包全流程。",
+    "hacksider/Deep-Live-Cam": "实时人脸替换工具，只需一张静态图片即可在视频会议或摄像头画面中完成换脸，仅在合法合规场景使用。",
+    "madriztra/Madify": "用 Rust 编写的 Windows 轻量浏览器，体积仅约 1 MB，内置 12 款主题、加密 DNS、广告拦截与自动关闭的隐私标签页。",
+    "adhikary97/RingScope": "本地优先的 iOS 应用，通过蓝牙连接 Oura Ring 4 智能戒指，无需云端即可展示健康数据仪表盘。",
+    "ktiays/UiUi": "UIKit 风格的跨平台 C++20 界面框架，提供视图、控件、导航、手势、弹簧动画与玻璃质感材质，覆盖多端。",
+    "zhu-j-faceonlive/Chotu-TTS": "仅 1 MB 的流式文本转语音引擎，单核 CPU 可达约百倍实时速度，支持离线运行于 Python 与浏览器端。",
+    "Return7-T/hd2d-world-builder": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
+    "mingdui/AI-Product-Skills": "面向产品经理的 AI 工作流：11 个 skill，把需求写成完整 PRD，再做成高保真可交互原型。",
+    "ltlkong/NullReader": "基于 Rust 的分布式网页抓取与内容抽取引擎，主打高并发采集与结构化数据分析场景。"
   }
 }
