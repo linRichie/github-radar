@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1269,6 +1269,17 @@
     "zhu-j-faceonlive/Chotu-TTS": "仅 1 MB 的流式文本转语音引擎，单核 CPU 可达约百倍实时速度，支持离线运行于 Python 与浏览器端。",
     "Return7-T/hd2d-world-builder": "从一句话到能走的 HD-2D 地图。用 AI 比较布局，试走白模，制作模型与贴图，检查角色通行和镜头效果。",
     "mingdui/AI-Product-Skills": "面向产品经理的 AI 工作流：11 个 skill，把需求写成完整 PRD，再做成高保真可交互原型。",
-    "ltlkong/NullReader": "基于 Rust 的分布式网页抓取与内容抽取引擎，主打高并发采集与结构化数据分析场景。"
+    "ltlkong/NullReader": "基于 Rust 的分布式网页抓取与内容抽取引擎，主打高并发采集与结构化数据分析场景。",
+    "21ar/open-ui": "收录大量真实场景的 UI 交互、动效模式与设计规范，为设计师和开发者提供可直接复用的参考素材库。",
+    "southforemancrack/Lossless-Scaling-Desktop": "无损缩放工具，用多种算法放大图像与视频而不损失画质，任意分辨率与跨平台场景下都能保持清晰。",
+    "houlong-xiong/Harmonic-Reasoning": "边思考边行动的异步连续时间滚动去噪方案，让 VLA 机器人策略具备实时反应能力。",
+    "1kleos1/Last-Drop": "用流体模拟解释摇晃瓶子为什么倒不出最后一滴，附补丁、小游戏与针对拳击手的回归测试。",
+    "context-dot-dev/slopsans": "一款 OpenType 字体，打字时自动给 AI 陈词滥调画下划线，可在浏览器里本地试用。",
+    "taylorotwell/tables": "一款原生极简的 macOS 电子表格应用，设计灵感来自 Apple Notes，主打轻量快捷的表格记录体验。",
+    "erfanzar/inferrax": "面向 Apple Silicon 的独立 Rust 加 Metal 4.1 大模型推理引擎，约 23GiB 内存即可运行 95B MoE 模型，为 Mac 本地推理提供新选择。",
+    "owencherry/ASPNET-CVE-2026-142748-Hardening": "针对 NemesIIS 漏洞（CVE-2026-142748）的 ASP.NET 与 Microsoft IIS 自动化加固套件，提供 machineKey 轮换、密钥更新与入侵后评估工具。",
+    "Zambrini/squirrel-view-opus-5-6": "开发者用 Python 与 Blender Cycles 程序化渲染出 30 秒短片《松鼠视角》，画面与合成音效全部由代码生成，展示 AI 电影制作流程。",
+    "owencherry/CVE-2026-142748-Defender": "面向 Microsoft IIS 与 ASP.NET 的 NemesIIS 漏洞防御套件，提供主动威胁检测、虚拟补丁与自动化应急响应能力。",
+    "holakirr/snow-ui": "由 ByeWind 设计、holakirr 实现并持续改进的 React 组件库，提供美观可交互的界面组件，适合快速搭建数据面板与后台页面。"
   }
 }
