@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1280,6 +1280,26 @@
     "owencherry/ASPNET-CVE-2026-142748-Hardening": "针对 NemesIIS 漏洞（CVE-2026-142748）的 ASP.NET 与 Microsoft IIS 自动化加固套件，提供 machineKey 轮换、密钥更新与入侵后评估工具。",
     "Zambrini/squirrel-view-opus-5-6": "开发者用 Python 与 Blender Cycles 程序化渲染出 30 秒短片《松鼠视角》，画面与合成音效全部由代码生成，展示 AI 电影制作流程。",
     "owencherry/CVE-2026-142748-Defender": "面向 Microsoft IIS 与 ASP.NET 的 NemesIIS 漏洞防御套件，提供主动威胁检测、虚拟补丁与自动化应急响应能力。",
-    "holakirr/snow-ui": "由 ByeWind 设计、holakirr 实现并持续改进的 React 组件库，提供美观可交互的界面组件，适合快速搭建数据面板与后台页面。"
+    "holakirr/snow-ui": "由 ByeWind 设计、holakirr 实现并持续改进的 React 组件库，提供美观可交互的界面组件，适合快速搭建数据面板与后台页面。",
+    "google-gemini/demolab": "谷歌 Gemini 官方演示实验室，汇集构建与复现 Gemini 模型演示所需的技能、提示词与脚本。",
+    "BerriAI/litellm": "轻量高速的 AI 网关，Rust 内核加 Python SDK，统一调用 100 多家 LLM 接口，内置成本追踪、护栏与负载均衡。",
+    "pingdotgg/t3code": "在任意电脑或手机上远程操控 Claude Code、Codex 等 AI 编码代理的优选客户端，随时随地接管编码任务。",
+    "anthropics/sandbox-runtime": "Anthropic 官方轻量沙箱工具，在操作系统层面为任意进程施加文件与网络访问限制，无需容器。",
+    "pydantic/monty": "Pydantic 出品的 Rust 实现安全 Python 沙箱，专为运行 AI 生成的代码设计，轻量隔离、可靠可控。",
+    "x119/OpenIHU": "面向沃尔沃车主的开源工具，让车主真正接管自己的爱车，掌控车辆功能。",
+    "cvhris144/uncensored-ai-photo-video-generators": "成人向 AI 图像与视频生成器导航页，汇总多款 18+ 生成工具的入口与介绍。",
+    "khang99kl/ai-pentest": "面向授权资产的 Web 安全评估工具包，涵盖被动检查、端点枚举、参数 fuzzing 与多格式报告导出。",
+    "adaptyteam/paywall-expert": "Claude Code 定价决策技能，用真实收入数据支撑付费墙决策：上线、观望还是回滚，都有钱说话。",
+    "yetone/alma": "AI 代理调度工具 herdr 的跨平台图形客户端，覆盖 macOS、Windows、Linux 桌面端与 iPhone、Android 移动端，随处管理代理。",
+    "xingrui7878-crypto/LokoSpace-AI-Desktop": "多智能体桌面工作台，内置 Agent 编排与 AI 插件框架，把 Claude Code、Codex 等拉进群聊协同。",
+    "Reukix/Reloc2": "Go 编写的 SSL 绕过代理工具，关联 CVE-2026-114015 漏洞编号，并附带 Apple 网络位置重写代理功能。",
+    "zeeekh35k/deepseek-pojia": "DeepSeek 破甲提示词与预设仓库，收录首轮手选 Max、多轮重锚、冷启动预热等策略，v4.2.0 自测通过。",
+    "graphviceroymodify/Lossless-Scaling-Desktop": "无损缩放工具 Lossless Scaling 的桌面端页面，介绍多格式图像视频的清晰放大方案。",
+    "imetn/homelab-os": "OpenWrt 家用网关自托管控制台，为家庭路由提供统一管理界面，homelab 玩家的网关面板。",
+    "Networkraclippers/AI-Image-Video-Generator": "面向成人的 AI 图像生成器推广页，提供提示词自定义与多种艺术风格选择。",
+    "nurettincoban/ai-prd-workflow": "面向 AI 编码代理的 RFC 驱动开发技能：从想法或代码库到 PRD、特性、规则与有序 RFC 再到评审代码。",
+    "aouicher/control-tower-agentic": "个人知识工作控制塔：Obsidian 仓库加 Claude Code 技能与定时报告，把任务、工单与优先级聚于一处。",
+    "LeoAlecksey/opsdeck": "DevOps 工程师工作台，单窗口集成终端、AI 助手、Kubernetes、SSH、数据库、IDE、告警与笔记，开源跨平台。",
+    "jordan-cutler/path-to-senior-engineer-handbook": "通往高级工程师的路线图手册，汇集晋升所需的精选资源，覆盖成长路径各阶段。"
   }
 }
