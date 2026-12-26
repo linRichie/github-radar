@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-27",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1300,6 +1300,30 @@
     "nurettincoban/ai-prd-workflow": "面向 AI 编码代理的 RFC 驱动开发技能：从想法或代码库到 PRD、特性、规则与有序 RFC 再到评审代码。",
     "aouicher/control-tower-agentic": "个人知识工作控制塔：Obsidian 仓库加 Claude Code 技能与定时报告，把任务、工单与优先级聚于一处。",
     "LeoAlecksey/opsdeck": "DevOps 工程师工作台，单窗口集成终端、AI 助手、Kubernetes、SSH、数据库、IDE、告警与笔记，开源跨平台。",
-    "jordan-cutler/path-to-senior-engineer-handbook": "通往高级工程师的路线图手册，汇集晋升所需的精选资源，覆盖成长路径各阶段。"
+    "jordan-cutler/path-to-senior-engineer-handbook": "通往高级工程师的路线图手册，汇集晋升所需的精选资源，覆盖成长路径各阶段。",
+    "0x0funky/agent-sprite-forge": "把一句话需求变成 2D 游戏美术的 Agent 技能：生成角色、动作、地图，甚至浏览器里直接玩的完整小游戏。",
+    "google/or-tools": "谷歌开源运筹学工具集：覆盖路径规划、线性与整数规划、约束求解与排班调度等组合优化场景。",
+    "future-agi/future-agi": "开源端到端 LLM 应用评测平台：追踪、评测、仿真、数据集、网关与护栏一体，支持自托管，Apache 2.0 协议。",
+    "sergebulaev/linkedin-skills": "面向领英的 Claude 技能集：12 个技能帮你写出像真人手笔的帖子与评论，系统经营职业影响力。",
+    "RxinnotRstar/Rxinns-video-museum": "收录某些奇怪的视频：把各类怪趣冷门影像集中陈列成在线视频馆，打开网页即可浏览观看。",
+    "opendatalab/MinerU": "文档智能转换工具：把 PDF、Office 等复杂文档精准解析并转成大模型友好的 Markdown 与 JSON 格式，供智能体工作流直接取用。",
+    "agegr/pi-web": "为 pi 编码智能体打造的 Web 界面：在浏览器中与 agent 交互、下发任务并查看执行过程。",
+    "fursonek/smooth": "用 Rust 编写的 Windows 11 效率工具：集成状态栏、主面板、应用启动与窗口切换，一站式桌面增强。",
+    "anomalyco/bloodshot": "以代码为先的电影工作室：用 Blood 语言写代码生成影片，把电影创作变成一种编程实践。",
+    "arezoumarita2-spec/ai-image-video-generators-no-filter": "汇总对比各家 AI 图像与视频生成器：按质量、一致性与单张成本横向评测，附工具点评与实测结论。",
+    "context-dot-dev/blood-browser": "从零用 Blood 语言实现的无头浏览器：支持网页与 Markdown 渲染、整页截图，兼容 Playwright、Puppeteer、Selenium 脚本及 MCP 协议集成。",
+    "Symbolia-Assurance/hybrid-cls-v2": "面向编程与语言模型的高效预填充方案：混合 KV-Cache 与快权重机制，降低长上下文推理开销。",
+    "brocketdesign/cat-cursor": "把 Mac 鼠标指针换成会动的猫（或狐狸、兔子）：支持自定义造型，让桌面光标瞬间萌起来。",
+    "rysana-os/ftlc": "C 与 C++ 编译器实现项目：从源码到目标产物的自研编译链，可用于编译原理学习与工具链研究。",
+    "ThornMinister31/Lossless-Scaling-Desktop": "无损缩放桌面工具：放大图像与视频不损画质，支持多种缩放算法与画面增强特性。",
+    "Abomination81/magic-scraper": "本地运行的 Python 网页抓取器：在终端或 AI 助手里直接使用，从网站、接口与文档中提取结构化的 JSON 与 CSV 数据。",
+    "everettjf/PocketNT": "用户态 NT 内核实现：让 Windows ARM64 应用程序在安卓设备上原生运行，全程无需虚拟机、指令转译或即时编译，性能损耗小。",
+    "garycaogan/gary-hometown-3d": "江南老家：46 秒一镜到底的老屋小院，全由 Blender 渲染；并附一套照着 AI 视频还原三维场景的完整做法与导出指引。",
+    "panaversity/learn-ai-native-startup": "AI 原生创业者学院课程：带你构建一个通用 AI 应用，探索一人公司做出独角兽级产品的路径。",
+    "zach22-1999/amazon-skills": "面向亚马逊卖家的开源 Agent 技能：覆盖选品调研、卖点验证、Listing 体检与广告关键词分析。",
+    "orico/www.mlcompendium.com": "AI 与机器学习资源大合集：系统梳理教程、论文与工具讲解，前身是 ML Compendium，持续更新维护。",
+    "rajrules21/sre-agent-skills": "十六个生产级站点可靠性、运维开发与平台工程方向的智能体技能文件，覆盖告警处置、容量巡检等场景，适配多款主流 AI 编码工具。",
+    "boracomet/gocker": "一个小巧的 Go 单二进制：通过人人看得懂的网页面板把应用部署上线，支持 Linux/macOS/Windows/FreeBSD。",
+    "URBoRTEX/fartuk-resto": "俄语项目：面向咖啡厅与餐馆老板的收银系统选型指南，横向对比价格与功能，定位为 iiko 与 r_keeper 的平价替代方案。"
   }
 }
