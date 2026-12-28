@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1324,6 +1324,12 @@
     "orico/www.mlcompendium.com": "AI 与机器学习资源大合集：系统梳理教程、论文与工具讲解，前身是 ML Compendium，持续更新维护。",
     "rajrules21/sre-agent-skills": "十六个生产级站点可靠性、运维开发与平台工程方向的智能体技能文件，覆盖告警处置、容量巡检等场景，适配多款主流 AI 编码工具。",
     "boracomet/gocker": "一个小巧的 Go 单二进制：通过人人看得懂的网页面板把应用部署上线，支持 Linux/macOS/Windows/FreeBSD。",
-    "URBoRTEX/fartuk-resto": "俄语项目：面向咖啡厅与餐馆老板的收银系统选型指南，横向对比价格与功能，定位为 iiko 与 r_keeper 的平价替代方案。"
+    "URBoRTEX/fartuk-resto": "俄语项目：面向咖啡厅与餐馆老板的收银系统选型指南，横向对比价格与功能，定位为 iiko 与 r_keeper 的平价替代方案。",
+    "mlflow/mlflow": "面向智能体与大模型的开源 AI 工程平台，支持调试、评估、监控与优化生产级应用，并统一管理模型、数据与访问权限。",
+    "PopostAI/popost": "用 AI 智能体重制短视频与图文爆款为可编辑项目，支持十余平台、200 多套模板及多种智能体，可免费本地运行。",
+    "User-fpj/-NSFW-AI-Image-Video-Generator": "汇总 2026 年 AI 陪伴与图像、视频生成平台的评测对比，覆盖功能、定价、画质、隐私控制与局限，附完整选购指南。",
+    "superdesk-one/superdesk": "面向代币化股票、RWA、IPO 与加密资产的 AI 分析终端，提供 MCP 服务与 Telegram 预警，兼顾人工与智能体使用。",
+    "vunokfertoas/codex-jailbreak": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+    "pingdotgg/t3os": "面向 AI 智能体的早期实验性操作系统，作者自嘲实现粗糙、尚处 alpha 阶段，提醒使用者谨慎尝试。"
   }
 }
