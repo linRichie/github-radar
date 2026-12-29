@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1341,6 +1341,24 @@
     "samyin999/busy-clawd": "住在 Claude 桌面应用消息框里的小助手，用可爱的动作演出 Claude 正在执行的任务，让等待过程更有陪伴感。",
     "Ping-2o/lara-f2": "lara 定制工具箱向 ANE 内核读写漏洞的移植版本，面向 Apple 神经引擎的深度定制与扩展，需具备一定逆向基础。",
     "Motionsites-AI/cinematic-scroll": "让 AI 代理构建电影感滚动网站的免费 Claude 技能，页面随滚动播放交互动画，适合叙事型落地页与产品故事。",
-    "mohitagw15856/pm-claude-skills": "面向产品经理的海量 Agent 技能集，含 PRD、复盘报告、租约文档等模板，兼容 Claude、ChatGPT、Gemini、Cursor 与 Codex。"
+    "mohitagw15856/pm-claude-skills": "面向产品经理的海量 Agent 技能集，含 PRD、复盘报告、租约文档等模板，兼容 Claude、ChatGPT、Gemini、Cursor 与 Codex。",
+    "thisnick/agent-wechat": "开源微信客户端替代方案（OpenClaw）：支持桌面、CLI、API 接入，并可供 AI 代理调用。",
+    "Lavenderbytreat/Lossless-Scaling-Desktop": "无损缩放桌面应用：用多种算法放大图像与视频而不损画质，支持多格式与清晰度调节。",
+    "farrashaykar/not-just-x": "检测并改写 AI 腔文本的去味器技能，覆盖英语、印尼语与中文多种媒介，让内容更像人写。",
+    "zhinea/tinydroid": "50 MB 内存跑起来的安卓模拟器：单进程运行 Android 11 应用，无需虚拟机，极端轻量。",
+    "EddizEge/nobody": "浏览器里实时绘制的『不存在的人』：可拉扯脸颊、泼水、造雪，互动式趣味玩具。",
+    "ashhart/Orbit": "iOS 端机群控制应用，用于远程管理云端部署的 iPhone 与安卓设备编队。",
+    "SawellApp/Daily-H1B-Sponsorship-Positions-2027": "汇总美国 H-1B 担保岗位：113 条职位提及提供担保，285 条列有雇主担保历史，数据每日更新。",
+    "NarYuki/Droidmony": "在 arm64 安卓手机上以普通应用运行鸿蒙系统：无需虚拟机、无需 Root。",
+    "AlbionDevTeam/albion-security-disclosure": "Albion Online 安全漏洞报告指南：含负责任披露流程、技术细节与官方处理说明。",
+    "Itskorrah/system-lens": "本地优先的 Windows 系统管理工具：理解、控制并优化你的电脑，免费开源且数据不出本机。",
+    "GTA-VI-Port-Vodka/.github": "该仓库为《GTA VI》PC 移植宣传项目的组织主页配置，描述自称是 Rockstar 新作的 PC 适配版。",
+    "DoneitP1/DepBisect": "找出哪些依赖更新组合会弄坏测试：在干净的 Python 环境中可复现地定位依赖冲突。",
+    "kathaleenprahm/Local-grammar-guard": "隐私优先的离线语法校对 CLI：100% 本地检查拼写与文风，零云端依赖。",
+    "kathaleenprahm/Disk-sentinel-cli": "轻量跨平台磁盘健康哨兵 CLI：监控 SSD/NVMe 磨损与 S.M.A.R.T. 指标，及时预警。",
+    "kathaleenprahm/Sentinel-edr-lite": "面向 Windows 的轻量行为 EDR 代理：监控可疑进程行为并告警，端点检测轻量化实现。",
+    "conorbronsdon/avoid-ai-writing": "审计并改写内容以去除 AI 写作痕迹的技能，可接入你常用的代理工作流使用。",
+    "EdoStra/Marketing-for-Founders": "面向创始人的实用营销资源集：帮你从 0 到 1 再到 1000 用户的获客打法与渠道清单。",
+    "DogInfantry/claude-skill-management-consultant-B1": "管理咨询与案例面试准备技能：用商业框架拆解问题，模拟咨询顾问分析业务挑战。"
   }
 }
