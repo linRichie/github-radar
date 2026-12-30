@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1359,6 +1359,20 @@
     "kathaleenprahm/Sentinel-edr-lite": "面向 Windows 的轻量行为 EDR 代理：监控可疑进程行为并告警，端点检测轻量化实现。",
     "conorbronsdon/avoid-ai-writing": "审计并改写内容以去除 AI 写作痕迹的技能，可接入你常用的代理工作流使用。",
     "EdoStra/Marketing-for-Founders": "面向创始人的实用营销资源集：帮你从 0 到 1 再到 1000 用户的获客打法与渠道清单。",
-    "DogInfantry/claude-skill-management-consultant-B1": "管理咨询与案例面试准备技能：用商业框架拆解问题，模拟咨询顾问分析业务挑战。"
+    "DogInfantry/claude-skill-management-consultant-B1": "管理咨询与案例面试准备技能：用商业框架拆解问题，模拟咨询顾问分析业务挑战。",
+    "andrew-babo/gflow4ai": "开源 Windows 桌面工作室，让 Claude、Cursor 等智能体用自有 Flow 账号生成图片与视频。",
+    "FogTsuchikage/Lossless-Scaling-Desktop": "无损缩放工具的桌面资料集，支持多格式图像视频缩放与多种算法，跨平台保持清晰度。",
+    "SandAI-org/MAGI-2": "开放权重音视频生成模型 MAGI-2 的推理代码，支持文生视频、图生视频与参考视频生成。",
+    "anomalyco/switchblade": "用 Blood 编写的跨平台原生键盘启动器，支持桌面搜索与剪贴板管理，覆盖三大桌面系统。",
+    "WindySha/WinDroid": "在 Android 应用内原生运行未修改的 Windows 10 Mobile ARM64，无需 root 或虚拟机。",
+    "every-app/openhawk": "开源产品分析平台，主打更低成本与更易自托管，提供事件分析、错误追踪与 MCP 接入。",
+    "LayoutXML/Umber-Finch-check": "检测本机是否运行过 Claude Desktop 隐藏设备校验及是否安装该组件，便于隐私自查。",
+    "Momentumeuvault/chat-gpt-astra-6.3-unlimited": "面向 Astra 6.3 工作流的桌面与网页封装界面，强调不设标准速率限制，适合连续长会话。",
+    "crypto-virtuos/product-wiki": "交易所产品知识库，覆盖现货、合约、跟单、清算与风控模块，整理需求、流程图、公式与验收用例。",
+    "rpraharaj/sdlc-agent-skills": "面向研发全周期各角色的独立 Agent 技能集，涵盖开发、产品、架构、测试、运维、UX 与安全。",
+    "filipjunczyk6-cmd/originpro-fajamir": "OriginPro 多峰拟合与模板重放辅助工具，可跨文件复用已保存的分析模板完成曲线拟合。",
+    "comet-ml/opik-skills": "用于将 Opik 接入 Claude Code 等编码智能体的技能，提供 LLM 可观测性埋点与追踪能力。",
+    "MakeSomeFakeNews/lemon-erp": "全开源无功能限制的 ERP 系统，含进销存、MES、WMS、财务、CRM、HR、BI 与 AI，支持多租户。",
+    "priyankavergadia/fde-cookbook": "面向前沿部署工程师的实践手册，收录 30 份可运行 AI 系统设计配方与客户交付技能。"
   }
 }
