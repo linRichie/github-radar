@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1373,6 +1373,15 @@
     "filipjunczyk6-cmd/originpro-fajamir": "OriginPro 多峰拟合与模板重放辅助工具，可跨文件复用已保存的分析模板完成曲线拟合。",
     "comet-ml/opik-skills": "用于将 Opik 接入 Claude Code 等编码智能体的技能，提供 LLM 可观测性埋点与追踪能力。",
     "MakeSomeFakeNews/lemon-erp": "全开源无功能限制的 ERP 系统，含进销存、MES、WMS、财务、CRM、HR、BI 与 AI，支持多租户。",
-    "priyankavergadia/fde-cookbook": "面向前沿部署工程师的实践手册，收录 30 份可运行 AI 系统设计配方与客户交付技能。"
+    "priyankavergadia/fde-cookbook": "面向前沿部署工程师的实践手册，收录 30 份可运行 AI 系统设计配方与客户交付技能。",
+    "physicsdolphin/nv-uefi-unlocker": "用 Rust 编写的固件预驱动显卡解锁工具，可放开多项显卡限制，兼容多个桌面系统，已在多数主流显卡上完成验证。",
+    "DeadInternetStudios/wet-pixels": "面向游戏开发的 AI 技能与 Python 工具包，为像素画加入实时三维动态光照与天气效果，适配 Godot 等引擎。",
+    "Spynovastaple/Lossless-Scaling-Desktop": "围绕无损缩放工具的资料与补丁集合，收录不同版本及画质放大算法配置，用于跨分辨率图像与视频缩放。",
+    "AffPapa/Kaban": "面向 macOS 的 Swift/WebKit 浏览器，按独立配置文件隔离文档、表格、笔记与邮件，并附英文使用指南。",
+    "colombo-77/Trapman": "针对 AI 攻击智能体设计的无尽蜜罐迷宫，用网络欺骗与拖延策略消耗自动化攻击并采集威胁情报。",
+    "stlin256/paper-broadside": "开放研究证据登记库，以戏谑的岸舰导弹名义收录可核查的学术证据，便于追溯论文主张的原始依据。",
+    "nick-ivanecky/open-product-management": "面向技术背景从业者的产品管理建议精选清单，汇集产品规划、路线图与团队管理等实战资料。",
+    "datasifaw/MiniBank_Cpp": "用 C++ 实现的银行系统模拟程序，涵盖账户、交易与转账等基础业务流程，适合作为课程实践项目。",
+    "juyterman1000/entroly": "本地优先的编码智能体效率层，负责上下文预算与恢复、输出核验及跨智能体任务续接，降低消耗与幻觉。"
   }
 }
