@@ -1,6 +1,6 @@
 {
   "_note": "榜单项目中文简介缓存（跨天累积，不按日过期）。由 WorkBuddy 定时任务维护：新上榜项目补译，已有条目复用。key = owner/repo。",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "zh": {
     "avatarmanz/VIctory-7900XTX": "针对 AMD RX 7900 XTX 显卡调优的 VIctory 兼容层分支，加快准备与纹理回读速度，仓库不含游戏文件。",
     "chanke17/KuroCat": "开源免费的原生桌面萌猫与 OBS 悬浮窗，可作为 Bongo Cat 替代品，支持全平台、数位板和在线皮肤工坊。",
@@ -1382,6 +1382,28 @@
     "stlin256/paper-broadside": "开放研究证据登记库，以戏谑的岸舰导弹名义收录可核查的学术证据，便于追溯论文主张的原始依据。",
     "nick-ivanecky/open-product-management": "面向技术背景从业者的产品管理建议精选清单，汇集产品规划、路线图与团队管理等实战资料。",
     "datasifaw/MiniBank_Cpp": "用 C++ 实现的银行系统模拟程序，涵盖账户、交易与转账等基础业务流程，适合作为课程实践项目。",
-    "juyterman1000/entroly": "本地优先的编码智能体效率层，负责上下文预算与恢复、输出核验及跨智能体任务续接，降低消耗与幻觉。"
+    "juyterman1000/entroly": "本地优先的编码智能体效率层，负责上下文预算与恢复、输出核验及跨智能体任务续接，降低消耗与幻觉。",
+    "t8y2/motty": "Go 原生远程桌面工具，集成 SSH、SFTP、端口转发、VNC/RDP 与 AI 助手、MCP，支持浏览器运行",
+    "OpenBMB/MiniCPM-o": "开源多模态模型项目，强调在思考与行动的同时具备看、听、说能力，实现视觉、语音与文本一体化交互",
+    "soxoj/maigret": "基于用户名在三万个网站归集公开账号线索的 Python 工具，用于汇总个人在网络上的公开足迹",
+    "google/osv-scanner": "用 Go 编写的漏洞扫描器，依托 osv.dev 开放漏洞数据库检查项目依赖是否存在已知安全漏洞",
+    "LadybirdBrowser/ladybird": "以 Rust 为主开发的独立浏览器项目，目标是不依赖现有浏览器引擎、从零构建自主的网页浏览实现",
+    "huggingface/speech-to-speech": "基于开源模型搭建语音智能体的 Python 项目，用于组合语音识别、语言模型与合成实现实时对话",
+    "hatchet-dev/hatchet": "用 Go 实现的编排引擎，面向后台任务、AI 智能体与持久化工作流，管理长时任务的调度与执行",
+    "DavidHDev/react-bits": "面向 React 与 Next.js 的开源组件库，提供大量可定制动效与交互组件，兼顾开发者与 AI 智能体使用",
+    "34306/jinsb": "以汇编语言编写的随机注入工具，面向特定软件与应用场景，项目本身仅提供简短说明",
+    "xraymemory/shrooms.md": "围绕 soul-md、Claude Code 与智能体提示词的技能仓库，项目仅有一句标语，具体能力需查看仓库内容",
+    "yasirnoori/unslop-dashboard": "一款 Claude 技能，用于把快速拼凑的仪表盘改造成更具设计感的版本，提升自助生成页面的视觉与排版质量",
+    "destacalestari56/wan-motion-review": "以外部站点导流为主的 AI 图像与写实视频工具推荐仓库，收录第三方工具链接，本身不含生成代码",
+    "Accio-org/SkyCUA": "实时计算机操作智能体项目，主打快速执行与按需思考的节奏控制，让智能体在桌面环境完成交互任务",
+    "indahcajames65/wan-video-cost-comparison": "按可用视频秒数对比 Wan 2.2 文生视频与图生视频运行成本的页面，并链接外部 AI 视频评测站点",
+    "achimala/superdream": "用 Swift 开发的 iOS 模拟器项目，为经典游戏提供现代图形渲染效果，改善老游戏在苹果设备上的观感",
+    "toyxyz/Anime-Character-AI-Guide": "面向 AI 智能体的 3D 动漫角色建模指南与 Face Lab 适配工具包，以 HTML 页面整理建模流程与参数",
+    "luisMDev/game-mechanics-skill": "整理二十种游戏设计机制的 Claude Code 技能，源自社交平台文章转录，为游戏玩法设计提供参考",
+    "koalabrezo/ValEngine": "基于 C++ 自研引擎的粉丝制作 VALORANT 训练器，免费开源，用于枪法与反应等练习场景",
+    "hitrich/prodspan": "可自托管的产品分析工具，基于 TypeScript 与 ClickHouse 追踪客户反馈、版本发布与收入风险",
+    "smukh/founder-decisions": "面向创业者的决策知识库，收录二十四篇随笔、十四位思想者与十九项决策技能，附离线提示词构建器与计算器",
+    "naderalawadii/ai-sdr-skill-alawadi": "免费 AI 销售开发技能，依据业务简报与知识库构建客户画像，每日筛选、评分并移交潜在销售线索",
+    "Cynthia3394/less-annoying-crm-desktop": "用 Rust 打包轻量级 CRM 的 Windows 桌面客户端，面向小团队集中管理联系人销售管线与共享任务清单"
   }
 }
